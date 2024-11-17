@@ -1,1 +1,2 @@
 # itws1100-F24-17
+We accessed the data from our shared repository to ensure that we could generate identical content across our local machines. This allowed each team member to work from the same base. After pulling the latest version of our group repository, we created a dedicated documentation folder. Inside this folder our Project Mockup, which outlines the project's core concept and visual representation, and our Project Team Plan, detailing the roles, responsibilities, and timelines for each team member.
