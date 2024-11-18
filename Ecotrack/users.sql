@@ -1,13 +1,13 @@
 CREATE TABLE users (
-   'userid' int(10) unsigned NOT NULL AUTO_INCREMENT,
-   'last_name' varchar(100) NOT NULL,
-   'first_name' varchar(100) NOT NULL,
-   'lvl' int(10) unsigned NOT NULL,
-   'points' int(10) unsigned NOT NULL,
-   `badges` JSON DEFAULT NULL,
-   `challenges_complete` JSON DEFAULT NULL,
-   `good_categories` JSON DEFAULT NULL,
-   `bad_categories` JSON DEFAULT NULL,
+   userid int(10) unsigned NOT NULL AUTO_INCREMENT,
+   last_name varchar(100) NOT NULL,
+   first_name varchar(100) NOT NULL,
+   lvl int(10) unsigned NOT NULL,
+   points int(10) unsigned NOT NULL,
+   badges JSON DEFAULT NULL,
+   challenges_complete JSON DEFAULT NULL,
+   good_categories JSON DEFAULT NULL,
+   bad_categories JSON DEFAULT NULL,
    PRIMARY KEY (userid)
 );
 
@@ -18,9 +18,8 @@ INSERT INTO users (
         '["badge1", "badge2", "badge3"]',
         '["challenge1", "challenge2"]',
         '["recycling", "energy"]',
-        '["transport, diet"]'
+        '["transport", "diet"]'
     ),
-
     ('Smith', 'Jane', 1, 0, 
         '["badge1", "badge4"]', 
         '["challenge1", "challenge3"]', 
