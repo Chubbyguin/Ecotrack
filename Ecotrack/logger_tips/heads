@@ -1,0 +1,99 @@
+<?php 
+  include('includes/init.inc.php'); // include the DOCTYPE and opening tags
+  include('includes/functions.inc.php'); // functions
+?>
+<title>Activity Logger</title>   
+
+<?php include('includes/head.inc.php'); ?>
+
+<h1>Activity Logger</h1>
+      
+<?php include('includes/menubody.inc.php'); ?>
+
+<?php
+$dbOk = false;
+
+/* Create a new database connection object, passing in the host, username,
+     password, and database to use. The "@" suppresses errors. */
+@$db = new mysqli('localhost', 'root', 'Marvin0101@', 'iit');
+
+if ($db->connect_error) {
+   echo '<div class="messages">Could not connect to the database. Error: ';
+   echo $db->connect_errno . ' - ' . $db->connect_error . '</div>';
+} else {
+   $dbOk = true;
+}
+
+// Have we posted?
+$havePost = isset($_POST["save"]);
+
+// Basic validation
+$errors = '';
+if ($havePost) {
+
+   // Get the output and clean it for output on-screen.
+   // First, let's get the output one param at a time.
+   // Could also output escape with htmlentities()
+   $title = htmlspecialchars(trim($_POST["title"]));
+   $year = htmlspecialchars(trim($_POST["year"]));
+
+   // special handling for the year
+   $yearFormat = 'Y';
+   $yearTime = strtotime($year . '-01-01');
+
+   // Add error handling and use strict comparison
+   $yearOk = $yearTime !== false && 
+            (date($yearFormat, $yearTime) === $year) && 
+            (intval($year) >= 1850 && intval($year) <= 2050);
+
+   $focusId = ''; // trap the first field that needs updating, better would be to save errors in an array
+
+   if ($title == '') {
+      $errors .= '<li>Title may not be blank</li>';
+      if ($focusId == '') $focusId = '#title';
+   }
+   if ($year == '') {
+      $errors .= '<li>Year may not be blank</li>';
+      if ($focusId == '') $focusId = '#year';
+   }
+   if (!$yearOk) {
+      $errors .= '<li>Enter a valid year in yyyy format from 1850 to 2050</li>';
+      if ($focusId == '') $focusId = '#year';
+   }
+
+   if ($errors != '') {
+      echo '<div class="messages"><h4>Please correct the following errors:</h4><ul>';
+      echo $errors;
+      echo '</ul></div>';
+      echo '<script type="text/javascript">';
+      echo '  $(document).ready(function() {';
+      echo '    $("' . $focusId . '").focus();';
+      echo '  });';
+      echo '</script>';
+   } else {
+      if ($dbOk) {
+         // Let's trim the input for inserting into mysql
+         // Note that aside from trimming, we'll do no further escaping because we
+         // use prepared statements to put these values in the database.
+         $titleForDb = trim($_POST["title"]);
+         $yearForDb = trim($_POST["year"]);
+
+         // Setup a prepared statement. Alternately, we could write an insert statement - but
+         // *only* if we escape our data using addslashes() or (better) mysqli_real_escape_string().
+         $insQuery = "insert into movies (`title`,`year`) values(?,?)";
+         $statement = $db->prepare($insQuery);
+         // bind our variables to the question marks
+         $statement->bind_param("ss", $titleForDb, $yearForDb);
+         // make it so:
+         $statement->execute();
+
+         // give the user some feedback
+         echo '<div class="messages"><h4>Success: ' . $statement->affected_rows . ' movie added to database.</h4>';
+         echo $title . ', released in ' . $year . '</div>';
+
+         // close the prepared statement obj
+         $statement->close();
+      }
+   }
+}
+?>
