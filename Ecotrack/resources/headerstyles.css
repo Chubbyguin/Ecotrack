@@ -2,8 +2,10 @@
     font-family: 'Bantayog';
     src: url("bantayog/Bantayog-Semilight.otf");
 }
-
 body{
+    margin:0;
+}
+head{
     margin:0;
 }
 .header{
