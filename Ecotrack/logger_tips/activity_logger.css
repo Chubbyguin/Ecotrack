@@ -1,0 +1,41 @@
+h1 {
+    text-align: center;
+}
+
+#addForm {
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#addForm .formData {
+    margin-bottom: 15px;
+}
+
+#addForm .field {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#addForm .value {
+    margin-bottom: 15px;
+}
+
+#addForm input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#addForm input[type="submit"]:hover {
+    background-color: #45a049;
+}
