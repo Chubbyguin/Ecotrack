@@ -2,12 +2,10 @@
     font-family: 'Bantayog';
     src: url("bantayog/Bantayog-Semilight.otf");
 }
-body{
-    margin:0;
-}
 head{
     margin:0;
 }
+
 .header{
     height: 80px;
     border-bottom:3px solid #1A5319;
@@ -44,11 +42,21 @@ head{
 }
 .menu{
     position:fixed;
-    top:82px;
+    top:80px;
     height:100vh;
     width:15vw;
     right:-15vw;
     padding-top:10px;
-    background-color: #80AF81;
-    border-left: 3px solid #1A5319;
+    background-color: #E9EED9;
+    border-left:3px solid #1A5319;
+
+}
+.menu li{
+    list-style: none;
+    padding-left: 10%;
+}
+.menutitle{
+    padding-left: 5%;
+    font-size: 15px;
+    font-weight: bold;
 }

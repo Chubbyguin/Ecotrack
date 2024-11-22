@@ -5,8 +5,10 @@
     <title>Ecotrack Profile</title>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="resources/headerstyles.css">
+    <link rel="stylesheet" href="resources/profile.css"">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="resources/dropdown.js" defer></script>
+    <script src="profile.js"></script>
 
     <section class="header">
         <h2><a href="Profile.html">
@@ -20,7 +22,7 @@
         </h3>
     </section>
     <div class="menu">
-        <li>Pages</li>
+        <p class="menutitle">Pages:</p>
         <li>link 1</li>
         <li>link 2</li>
         <li>link 3</li>
@@ -29,5 +31,14 @@
 
 </head>
 <body>
-    
+    <section class="userInfo">
+        <ul>
+            <li>Name:</li>
+            <li>Level:</li>
+            <div id="levelContainer">
+                <div id="levelBar"></div>
+            </div>
+            <li>Badges:</li>
+        </ul>
+    </section>
 </body>
