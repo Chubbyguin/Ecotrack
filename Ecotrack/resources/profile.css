@@ -29,3 +29,13 @@ body{
     width: 25%;
     background-color: #C2FFC7;
 }
+#levelAmount{
+    justify-content: space-between;
+}
+#levelAmount span{
+    display: inline;
+}
+#displayBadges li{
+    list-style: none;
+    display: inline;
+}
