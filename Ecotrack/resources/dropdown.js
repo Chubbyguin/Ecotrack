@@ -1,6 +1,6 @@
 menuOut=false;
 
-$('.dropMenu').click(function(){
+$('.dropDownMenu').click(function(){
   if (menuOut){
   		//Menu is visible, so HIDE menu
       $('.menu').animate({
@@ -14,4 +14,5 @@ $('.dropMenu').click(function(){
       },800);
       menuOut = true;
   }
+    
 })
