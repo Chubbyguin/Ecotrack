@@ -1,0 +1,88 @@
+$(document).ready(function () {
+    console.log("Document ready");  // Check if code is running at all
+
+    class Question {
+        constructor(q, choices, weight, links, subject){
+            this.q = q;
+            this.choices = choices;
+            this.weight = weight;
+            this.links = links;
+            this.subject = subject;
+        }
+    }
+
+    $.ajax({
+        url: "activity_logger.php",
+        method: "GET",
+        dataType: "json",
+    })
+    .then(function(responseData){
+        console.log("First AJAX response:", responseData);  // Check first AJAX response
+        const firstName = responseData.first_name;
+        const badCategories = responseData.bad_categories;
+        const badSubjects = responseData.bad_subjects;
+
+        return $.ajax({
+            url: "logger_questions.js",
+            method: "GET",
+            dataType: "json",
+        });
+    })
+    .then(function(questionData){
+        console.log("Second AJAX response:", questionData);  // Check second AJAX response
+        var questionsArr = [];
+        const totalCategories = ["transportation", "energy", "waste", "purchasing", "diet"];
+        const questionBank = questionData.questionBank;
+        while(totalCategories.length > 0){
+            const randomIndex = Math.floor(Math.random() * totalCategories.length);
+            var categoryName = totalCategories[randomIndex];
+            const randomCategory = totalCategories.splice(randomIndex, 1)[0];
+
+            for(var i = 0; i < questionBank.length; i++){
+                if(questionBank[i].category == categoryName){
+                    var questionsList = questionBank[i].questions;
+                    var randomIndex2 = Math.floor(Math.random() * questionsList.length);
+                    var selectedQuestion = questionsList[randomIndex2];
+                    const q100 = new Question(
+                        selectedQuestion.question,
+                        selectedQuestion.choices,
+                        selectedQuestion["question-weight"],
+                        selectedQuestion.links,
+                        selectedQuestion.subject
+                    );                                    
+                    questionsArr.push(q100);
+                    break;
+                }
+            }
+        }
+        console.log("Questions array built:", questionsArr);  // Check array before returning
+        return questionsArr;
+    })
+    // .then(function(questionsArr) {
+    //     console.log("Final then block, questionsArr:", questionsArr);  // Check final array
+    //     console.log(questionsArr.length);
+    //     for(var i = 0; i < questionsArr.length; i++){
+    //         console.log(questionsArr[i].q);
+    //     }
+    // })
+    .then(function(questionsArr) {
+        for (var i = 0; i < questionsArr.length; i++) {
+            var output = "<div class=\"question-container\" data-question=\"" + i + "\">";
+            output += "<div class=\"question\">" + questionsArr[i].q + "</div>";
+            output += "<div class=\"options-container\">";
+
+            for (var j = 0; j < questionsArr[i].choices.length; j++) {
+                output += "<button class=\"option-circle\" onclick=\"selectOption(this, " + i + ")\">" 
+                               + questionsArr[i].choices[j] + "</button>";
+            }
+        
+            output += "</div>";
+            output += "</div>";
+
+            $('.total-question-container').append(output);
+        }
+    })
+    .catch(function(error) {
+        console.error("Error occurred:", error);
+    });
+});

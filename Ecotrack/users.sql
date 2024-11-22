@@ -1,5 +1,6 @@
 CREATE TABLE users (
    userid int(10) unsigned NOT NULL AUTO_INCREMENT,
+   email varchar(100) NOT NULL,
    last_name varchar(100) NOT NULL,
    first_name varchar(100) NOT NULL,
    lvl int(10) unsigned NOT NULL,
@@ -8,21 +9,24 @@ CREATE TABLE users (
    challenges_complete JSON DEFAULT NULL,
    good_categories JSON DEFAULT NULL,
    bad_categories JSON DEFAULT NULL,
+   bad_subjects JSON DEFAULT NULL,
    PRIMARY KEY (userid)
 );
 
 INSERT INTO users (
-    last_name, first_name, lvl, points, badges, challenges_complete, good_categories, bad_categories
+    email, last_name, first_name, lvl, points, badges, challenges_complete, good_categories, bad_categories, bad_subjects
 ) VALUES
-    ('Doe', 'John', 1, 0,
-        '["badge1", "badge2", "badge3"]',
-        '["challenge1", "challenge2"]',
-        '["recycling", "energy"]',
-        '["transport", "diet"]'
+    ('johndoe@gmail.com','Doe','John', 1, 0,
+        '[]',
+        '[]',
+        '["purchasing", "energy", "waste", "transportation", "diet"]',
+        '[]',
+        '[]'
     ),
-    ('Smith', 'Jane', 1, 0, 
+    ('janesmith@gmail.com','Smith','Jane', 1, 0, 
         '["badge1", "badge4"]', 
         '["challenge1", "challenge3"]', 
-        '["energy", "transportation"]', 
-        '["water", "electricity"]'
+        '["energy", "transportation", "waste"]', 
+        '["purchasing", "diet"]',
+        '["minimal_packaging","local_food","home_growing"]'
     );
