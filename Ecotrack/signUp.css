@@ -1,9 +1,13 @@
 /* General Styles */
+@font-face {
+    font-family: 'Bantayog';
+    src: url("bantayog/Bantayog-Semilight.otf");
+}
 body {
-    font-family: Arial, sans-serif;
-    font-variant: uppercase; /* Makes all text small caps */
+    font-family: "Bantayog";
+    font-variant: uppercase;
     color: #1A5319;
-    margin: 0;
+    margin: 0;  /* Already reset in headerstyles.css */
     padding: 0;
     display: flex;
     height: 100vh;
@@ -16,12 +20,12 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-color: #e8f5e9;
+    background-color: #fafafa;
 }
 
 .left .logo {
-    max-width: 50%; /* Scale width relative to container */
-    max-height: 50%; /* Scale height relative to container */
+    max-width: 20%; /* Scale width relative to container */
+    max-height: 20%; /* Scale height relative to container */
     width: auto; /* Maintain aspect ratio */
     height: auto; /* Maintain aspect ratio */
     object-fit: contain; /* Ensure proper scaling */
@@ -44,6 +48,7 @@ body {
     border-radius: 8px;
     padding: 20px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 40px; /* Adjust this value as needed to move the form down */
 }
 
 .form-container h2 {
@@ -63,6 +68,7 @@ form input {
     font-size: 16px;
     border: 1px solid #ccc;
     border-radius: 4px;
+    
 }
 
 form button {
@@ -97,8 +103,31 @@ form button:hover {
 }
 
 .left h3 {
+    font-family: "Bantayog";
     font-size: 25px;
     font-weight: bold;
     text-align: center;  /* Center-aligns the text */
     margin-bottom: 0px; /* Adds space between the text and logo */
+}
+
+.left h4 {
+    font-family: "Bantayog";
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;  /* Center-aligns the text */
+    margin-bottom: 0px; /* Adds space between the text and logo */
+}
+
+.left h1 {
+    font-family: "Bantayog";
+    font-size: 70px;
+    font-weight: bold;
+    text-align: center;  /* Center-aligns the text */
+    margin-bottom: 0px; /* Adds space between the text and logo */
+    margin-top: 0px;
+}
+
+.right p {
+    font-size: 18px;
+    margin-bottom: 10px;
 }

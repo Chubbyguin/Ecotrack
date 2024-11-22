@@ -3,13 +3,15 @@ $(document).ready(function () {
         event.preventDefault();
 
         // Collect user input
-        const name = $("#name").val();
+        const firstName = $("#firstName").val();
+        const lastName = $("#LastName").val();
         const email = $("#email").val();
         const password = $("#password").val();
 
         // Store data in variables
         const userData = {
-            name: name,
+            firstName: firstName,
+            lastName: lastName,
             email: email,
             password: password
         };
