@@ -87,3 +87,27 @@ h1 {
 #nextButton {
     margin-right: 0;
 }
+
+.finish_container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.finish_hidden {
+    display: none;
+}
+
+.finish {
+    background: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px 10px;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bolder;
+}
