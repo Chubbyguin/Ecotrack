@@ -2,7 +2,7 @@ h1 {
     text-align: center;
 }
 
-#addForm {
+.total-question-container {
     width: 80%;
     max-width: 600px;
     margin: 0 auto;
@@ -11,22 +11,28 @@ h1 {
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-
-#addForm .formData {
-    margin-bottom: 15px;
-}
-
-#addForm .field {
-    display: block;
+  
+.active-question-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     margin-bottom: 5px;
     font-weight: bold;
 }
 
-#addForm .value {
+.active-question-container .question {
+    flex-basis: 100%;
     margin-bottom: 15px;
+    text-align: center;
+    font-size: 25px;
 }
 
-#addForm input[type="submit"] {
+.active-question-container .options-container {
+    flex-basis: 100%;
+    text-align: center;
+}
+
+.active-question-container .option-circle {
     background-color: #4CAF50;
     color: white;
     padding: 10px 20px;
@@ -34,8 +40,50 @@ h1 {
     border-radius: 5px;
     cursor: pointer;
     font-size: 16px;
+    margin: 5px;
+    flex-grow: 1;
+    text-align: center;
 }
 
-#addForm input[type="submit"]:hover {
+.active-question-container .option-circle:hover {
     background-color: #45a049;
+}
+  
+.disabled-question-container {
+    display: none; /* Hide the disabled questions initially */
+}
+
+.navigation {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.navigation .question-counter {
+    font-size: 18px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.nav-button {
+    background: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px 10px;
+}
+
+.nav-button:hover {
+    background-color: #45a049;
+}
+
+#prevButton {
+    display: none;
+}
+
+#nextButton {
+    margin-right: 0;
 }

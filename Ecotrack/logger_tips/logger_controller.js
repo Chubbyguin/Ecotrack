@@ -33,6 +33,7 @@ $(document).ready(function () {
         var questionsArr = [];
         const totalCategories = ["transportation", "energy", "waste", "purchasing", "diet"];
         const questionBank = questionData.questionBank;
+        // Selects five completely random questions from logger_questions.js
         while(totalCategories.length > 0){
             const randomIndex = Math.floor(Math.random() * totalCategories.length);
             var categoryName = totalCategories[randomIndex];
@@ -43,6 +44,7 @@ $(document).ready(function () {
                     var questionsList = questionBank[i].questions;
                     var randomIndex2 = Math.floor(Math.random() * questionsList.length);
                     var selectedQuestion = questionsList[randomIndex2];
+                    // Constructs a new Question instance based on selected random question
                     const q100 = new Question(
                         selectedQuestion.question,
                         selectedQuestion.choices,
@@ -58,21 +60,20 @@ $(document).ready(function () {
         console.log("Questions array built:", questionsArr);  // Check array before returning
         return questionsArr;
     })
-    // .then(function(questionsArr) {
-    //     console.log("Final then block, questionsArr:", questionsArr);  // Check final array
-    //     console.log(questionsArr.length);
-    //     for(var i = 0; i < questionsArr.length; i++){
-    //         console.log(questionsArr[i].q);
-    //     }
-    // })
     .then(function(questionsArr) {
+        // Creates HTML for each question, with the first one being unique
         for (var i = 0; i < questionsArr.length; i++) {
-            var output = "<div class=\"question-container\" data-question=\"" + i + "\">";
+            if(i==0){
+                var output = "<div class=\"active-question-container\" data-question=\"" + i + "\">"; 
+            }
+            else{
+                var output = "<div class=\"disabled-question-container\" data-question=\"" + i + "\">"; 
+            }
             output += "<div class=\"question\">" + questionsArr[i].q + "</div>";
             output += "<div class=\"options-container\">";
 
             for (var j = 0; j < questionsArr[i].choices.length; j++) {
-                output += "<button class=\"option-circle\" onclick=\"selectOption(this, " + i + ")\">" 
+                output += "<button class=\"option-circle\" onclick=\"selectOption(this, " + i + ", responseMap)\">" 
                                + questionsArr[i].choices[j] + "</button>";
             }
         
