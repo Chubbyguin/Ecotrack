@@ -52,6 +52,12 @@ document.addEventListener('DOMContentLoaded', function () {
                         }
                         // If the previous question is the fourth question, the next button should be added back
                         if(newQuestionCount == 4){
+                            // Ensure that the finish button is removed before moving on
+                            const finishChecker = document.querySelector('.finish');
+                            if(finishChecker){
+                                finishChecker.classList.remove('finish');
+                                finishChecker.classList.add('finish_hidden');
+                            }
                             nextButton.style.display = '';
                             nextButton.style.marginRight = '0';
                         }
