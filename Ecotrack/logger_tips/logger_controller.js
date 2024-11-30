@@ -1,3 +1,5 @@
+var questionsArr = [];
+
 $(document).ready(function () {
     console.log("Document ready");  // Check if code is running at all
 
@@ -30,7 +32,6 @@ $(document).ready(function () {
     })
     .then(function(questionData){
         console.log("Second AJAX response:", questionData);  // Check second AJAX response
-        var questionsArr = [];
         const totalCategories = ["transportation", "energy", "waste", "purchasing", "diet"];
         const questionBank = questionData.questionBank;
         // Selects five completely random questions from logger_questions.js

@@ -55,8 +55,7 @@ document.addEventListener('DOMContentLoaded', function () {
                             // Ensure that the finish button is removed before moving on
                             const finishChecker = document.querySelector('.finish');
                             if(finishChecker){
-                                finishChecker.classList.remove('finish');
-                                finishChecker.classList.add('finish_hidden');
+                                finishChecker.style.display = 'none';
                             }
                             nextButton.style.display = '';
                             nextButton.style.marginRight = '0';
@@ -65,6 +64,14 @@ document.addEventListener('DOMContentLoaded', function () {
                     }
                 }
             }
+        });
+    }
+
+    const finButton = document.querySelector('.finish');
+    console.log("Clicked!");
+    if(finButton){
+        finButton.addEventListener('click', function(){
+            clickFinish();
         });
     }
 
@@ -91,7 +98,7 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 function viewFinish(){
-    const finishButton = document.querySelector('.finish_hidden');
+    const finishButton = document.querySelector('.finish');
     for(let [key,value] of responseMap){
         if(value == "NULL"){
             // User still has to complete more questions
@@ -99,6 +106,34 @@ function viewFinish(){
         }
     }
     // If reached here, user has answered all questions and finish is displayed
-    finishButton.classList.remove('finish_hidden');
-    finishButton.classList.add('finish');
+    finishButton.style.display = 'block';
+}
+
+function clickFinish(){
+    const finishButtonCheck = document.querySelector('.finish');
+
+    // Disable the viewing for the current active question along with the finish button
+
+    finishButtonCheck.style.display = 'none';
+
+    var activeQues = document.querySelector('.active-question-container');
+    activeQues.classList.remove('active-question-container');
+    activeQues.classList.add('disabled-question-container');
+    var totalContainer = document.querySelector('.total-question-container');
+    totalContainer.style.display = 'none';
+
+    // Build the review answers
+    var output = '<div class="review-answers">';
+    output += "<h4>Please review your answers before you submit.</h4>";
+    let arrIndex = 0;
+
+    for(let [key,value] of responseMap){
+        const questString = questionsArr[arrIndex].q;
+        output += "<p>" + questString + "   " + "<em>" + value + "</em></p>";
+        arrIndex++;
+    }
+    output += "</div>";
+
+    const checkAnswersContainer = document.querySelector('.check_answers');
+    checkAnswersContainer.innerHTML = output;
 }
