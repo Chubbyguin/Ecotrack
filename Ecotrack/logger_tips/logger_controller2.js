@@ -118,7 +118,7 @@ function clickFinish(){
 
     var activeQues = document.querySelector('.active-question-container');
     activeQues.classList.remove('active-question-container');
-    activeQues.classList.add('disabled-question-container');
+    activeQues.classList.add('last-question-container');
     var totalContainer = document.querySelector('.total-question-container');
     totalContainer.style.display = 'none';
 
@@ -136,4 +136,30 @@ function clickFinish(){
 
     const checkAnswersContainer = document.querySelector('.check_answers');
     checkAnswersContainer.innerHTML = output;
+    const checkBackSubmit = document.querySelector('.back-submit');
+    checkBackSubmit.style.display = 'flex';
+}
+
+function clickNo(){
+    const getFinish = document.querySelector('.finish');
+    const getLastQuestion = document.querySelector('.last-question-container');
+    const getTotalContainer = document.querySelector('.total-question-container');
+    const getAnswersContainer = document.querySelector('.review-answers');
+    const getBackSubmit = document.querySelector('.back-submit');
+
+    getAnswersContainer.style.display = 'none';
+    getBackSubmit.style.display = 'none';
+    getTotalContainer.style.display = 'block';
+
+    getLastQuestion.classList.remove('last-question-container');
+    getLastQuestion.classList.add('active-question-container');
+
+    getFinish.style.display = 'block';
+
+    return;
+}
+
+function clickSubmit(){
+    // Post Ajax....
+    return;
 }
