@@ -9,6 +9,5 @@ $(document).ready(function () {
         levelText.textContent = `Level: ${percentage}%`;
     }
 
-    // Example usage
     setTimeout(() => setLevel(75), 1000);
 });
