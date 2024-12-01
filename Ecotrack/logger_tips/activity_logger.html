@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
 </head>
 
-<h1>[First-Name]'s Activity Logger</h1>
+<h1 class="WelcomeMsg"></h1>
 
 <script>
     function selectOption(button, questionIndex){
@@ -31,14 +31,14 @@
 </div>
 
 <div class="welcome">
-    <h3>Welcome to your personalized Activity Logger, [First-Name]!</h3>
-    <h4>There are a few rules and things to keep in mind while filling this out.</h4>
+    <h3>Welcome to your personalized Activity Logger!</h3>
+    <h4>There are a few rules and things to keep in mind:</h4>
     <ol>
         <li>Do not lie on any of these questions. Remember, this is solely for your benefit.</li>
         <li>You are free to exit this Activity Logger at any point without risk of data loss.</li>
         <li>You may refresh at any point, but note that doing so will cause you to come back to this screen and generate a completely new set of questions.</li>
     </ol>
-    <h4>That's all! Try your best to be honest and genuine with your answers.</h4>
+    <h4>That's all! Try your best and <em>be honest!</em></h4>
     <button class="goQuestions">Let's Go</button>
 </div>
 
@@ -56,11 +56,13 @@
     </div>
 </div>
 
-<div class="thanks">
-    <span class="blinkMe">THANK YOU!</span> <br> Your response has been recorded. We value your time spent completing your activity logger.
-    <h4>Click below to view your sustainability tips directly, or feel free to exit.</h4>
-</div>
+<div class="thanks_view">
+    <div class="thanks">
+        <span class="blinkMe">THANK YOU!</span> <br> Your response has been recorded. We value your time spent completing your activity logger.
+        <h4>Click below to view your sustainability tips directly, or feel free to exit.</h4>
+    </div>
 
-<div class="view-sustain-tips">
-    <button class="go-sustain">See my Sustainability Tips</button>
+    <div class="view-sustain-tips">
+        <button class="go-sustain" onclick="window.location.href='sustainability_tips.html';">View my Sustainability Tips</button>
+    </div>
 </div>

@@ -14,18 +14,18 @@ $(document).ready(function () {
     }
 
     $.ajax({
-        url: "activity_logger.php",
+        url: "getUserInfo.php",
         method: "GET",
         dataType: "json",
     })
     .then(function(responseData){
         console.log("First AJAX response:", responseData);  // Check first AJAX response
         const firstName = responseData.first_name;
-        const badCategories = responseData.bad_categories;
-        const badSubjects = responseData.bad_subjects;
+        const getWelcomeMsg = document.querySelector('.WelcomeMsg');
+        getWelcomeMsg.append(firstName + "'s Activity Logger");
 
         return $.ajax({
-            url: "logger_questions.js",
+            url: "questionBank.js",
             method: "GET",
             dataType: "json",
         });
@@ -46,13 +46,15 @@ $(document).ready(function () {
                     var randomIndex2 = Math.floor(Math.random() * questionsList.length);
                     var selectedQuestion = questionsList[randomIndex2];
                     // Constructs a new Question instance based on selected random question
+                    // console.log(selectedQuestion.image);
                     const q100 = new Question(
                         selectedQuestion.question,
                         selectedQuestion.choices,
                         selectedQuestion["question-weight"],
                         selectedQuestion.links,
                         selectedQuestion.subject
-                    );                                    
+                    );
+                    console.log(JSON.stringify(selectedQuestion, null, 2));                         
                     questionsArr.push(q100);
                     break;
                 }
@@ -71,6 +73,7 @@ $(document).ready(function () {
                 var output = "<div class=\"disabled-question-container\" data-question=\"" + i + "\">"; 
             }
             output += "<div class=\"question\">" + questionsArr[i].q + "</div>";
+            output += "<div class=\"img\">" + "<img src=\"images/" + questionsArr[i].links + ".png\" width=\"375\" height=\"300\">" + "</div>";
             output += "<div class=\"options-container\">";
 
             for (var j = 0; j < questionsArr[i].choices.length; j++) {

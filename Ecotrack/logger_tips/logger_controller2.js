@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function () {
     $('.submit-button').click(function(){ 
         $.ajax({
             type: "post",
-            url: "sustainability_tips.php",
+            url: "updateScores.php",
             dataType: "json",
             data: {
                 questionsArr: questionsArr,
