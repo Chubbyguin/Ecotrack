@@ -2,6 +2,14 @@ document.addEventListener('DOMContentLoaded', function () {
     const nextButton = document.getElementById('nextButton');
     const prevButton = document.getElementById('prevButton');
 
+    $('.goQuestions').click(function(){
+        const getStart = document.querySelector('.total-question-container');
+        const getWelcome = document.querySelector('.welcome');
+        
+        getStart.style.display = 'block'
+        getWelcome.style.display = 'none';
+    });
+
     if (nextButton && prevButton) {
         nextButton.addEventListener('click', function () {
             const activeQuestion = document.querySelector('.active-question-container');
@@ -75,6 +83,54 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
+    $('.submit-button').click(function(){ 
+        $.ajax({
+            type: "post",
+            url: "sustainability_tips.php",
+            dataType: "json",
+            data: {
+                questionsArr: questionsArr,
+                responseMap: responseMap
+            },
+            success: function(responseData, status) {
+                console.log("Response from server:", responseData);
+            },
+            error: function(msg) {
+                console.log(msg.status + " " + msg.statusText);
+            }
+        });
+
+        // Make everything dissapear except for the results text
+        const getBackSubmit = document.querySelector('.back-submit');
+        const getAnswersContainer = document.querySelector('.review-answers');
+
+        getAnswersContainer.style.display = 'none';
+        getBackSubmit.style.display = 'none';
+        
+        // Now get the congratulations message and display it
+        const getThanks = document.querySelector('.thanks');
+        getThanks.style.display = 'flex';
+        const getViewSustain = document.querySelector('.view-sustain-tips');
+        getViewSustain.style.display = "block";
+    });
+
+    $('.back-button').click(function(){
+        const getFinish = document.querySelector('.finish');
+        const getLastQuestion = document.querySelector('.last-question-container');
+        const getTotalContainer = document.querySelector('.total-question-container');
+        const getAnswersContainer = document.querySelector('.review-answers');
+        const getBackSubmit = document.querySelector('.back-submit');
+    
+        getAnswersContainer.style.display = 'none';
+        getBackSubmit.style.display = 'none';
+        getTotalContainer.style.display = 'block';
+        
+        getLastQuestion.classList.remove('last-question-container');
+        getLastQuestion.classList.add('active-question-container');
+    
+        getFinish.style.display = 'block';
+    });
+
     if (typeof selectOption === 'function') {
         // Only redefine if the inline definition exists
         selectOption = function(button, questionIndex, responseMap) {
@@ -138,28 +194,4 @@ function clickFinish(){
     checkAnswersContainer.innerHTML = output;
     const checkBackSubmit = document.querySelector('.back-submit');
     checkBackSubmit.style.display = 'flex';
-}
-
-function clickNo(){
-    const getFinish = document.querySelector('.finish');
-    const getLastQuestion = document.querySelector('.last-question-container');
-    const getTotalContainer = document.querySelector('.total-question-container');
-    const getAnswersContainer = document.querySelector('.review-answers');
-    const getBackSubmit = document.querySelector('.back-submit');
-
-    getAnswersContainer.style.display = 'none';
-    getBackSubmit.style.display = 'none';
-    getTotalContainer.style.display = 'block';
-
-    getLastQuestion.classList.remove('last-question-container');
-    getLastQuestion.classList.add('active-question-container');
-
-    getFinish.style.display = 'block';
-
-    return;
-}
-
-function clickSubmit(){
-    // Post Ajax....
-    return;
 }

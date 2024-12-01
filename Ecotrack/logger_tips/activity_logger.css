@@ -1,9 +1,24 @@
+body {
+    background-color: #80AF81;
+}
+
 h1 {
     text-align: center;
 }
 
-.total-question-container {
+.welcome {
     display: block;
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.total-question-container {
+    display: none;
     width: 80%;
     max-width: 600px;
     margin: 0 auto;
@@ -132,6 +147,7 @@ h1 {
 .review-answers h4 {
     font-size: 20px;
     font-weight: bold;
+    height: 50%;
 }
 
 .review-answers p {
@@ -186,3 +202,35 @@ h1 {
 .submit-button:hover {
     background-color: #388E3C; /* Darker green on hover */
 }
+
+.thanks {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: auto;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+
+.blinkMe {
+    font-size: 30px;
+    color: purple;
+    animation: blinker 1s linear infinite;
+ }
+
+ @keyframes blinker {
+    50% {
+       opacity: 0;
+    }
+ }
+
+ .view-sustain-tips {
+    display: none;
+ }

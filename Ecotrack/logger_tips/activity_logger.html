@@ -9,13 +9,6 @@
 
 <h1>[First-Name]'s Activity Logger</h1>
 
-<!-- Right and left arrows for previous or next questions -->
-<!-- <div class="navigation">
-   <button class="nav-button" id="prevButton" onclick="previousQuestion()">←</button>
-   <span class="question-counter" id="questionCounter">Question 1 of 4</span>
-   <button class="nav-button" id="nextButton" onclick="nextQuestion()">→</button>
-</div> -->
-
 <script>
     function selectOption(button, questionIndex){
         console.log("Initial declaration, error if you see this in Developer Tools.");
@@ -37,8 +30,20 @@
      </div>
 </div>
 
+<div class="welcome">
+    <h3>Welcome to your personalized Activity Logger, [First-Name]!</h3>
+    <h4>There are a few rules and things to keep in mind while filling this out.</h4>
+    <ol>
+        <li>Do not lie on any of these questions. Remember, this is solely for your benefit.</li>
+        <li>You are free to exit this Activity Logger at any point without risk of data loss.</li>
+        <li>You may refresh at any point, but note that doing so will cause you to come back to this screen and generate a completely new set of questions.</li>
+    </ol>
+    <h4>That's all! Try your best to be honest and genuine with your answers.</h4>
+    <button class="goQuestions">Let's Go</button>
+</div>
+
 <div class="finish_container">
-    <button class="finish">FINISH</button>
+    <button class="finish">Done</button>
 </div>
 
 <div class="check_answers"></div>
@@ -46,7 +51,16 @@
 <div class="back-submit">
     <h3>Would you like to submit your answers now?</h3>
     <div class="all_buttons">
-        <button class="back-button" onclick="clickNo()">NO, go back</button>
+        <button class="back-button">NO, go back</button>
         <button class="submit-button">YES, submit</button>
     </div>
+</div>
+
+<div class="thanks">
+    <span class="blinkMe">THANK YOU!</span> <br> Your response has been recorded. We value your time spent completing your activity logger.
+    <h4>Click below to view your sustainability tips directly, or feel free to exit.</h4>
+</div>
+
+<div class="view-sustain-tips">
+    <button class="go-sustain">See my Sustainability Tips</button>
 </div>
