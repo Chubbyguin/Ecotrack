@@ -1,28 +1,57 @@
 CREATE TABLE users (
-   userid int(10) unsigned NOT NULL AUTO_INCREMENT,
-   last_name varchar(100) NOT NULL,
-   first_name varchar(100) NOT NULL,
-   lvl int(10) unsigned NOT NULL,
-   points int(10) unsigned NOT NULL,
-   badges JSON DEFAULT NULL,
-   challenges_complete JSON DEFAULT NULL,
-   good_categories JSON DEFAULT NULL,
-   bad_categories JSON DEFAULT NULL,
-   PRIMARY KEY (userid)
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    username VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    lvl int(10) unsigned NOT NULL,
+    points int(10) unsigned NOT NULL,
+    badges JSON DEFAULT '[]',
+    completed_challenges JSON DEFAULT '[]',
+    category_scores JSON DEFAULT '{
+        "purchasing": {
+            "public_transportation": 0,
+            "fuel_efficiency": 0,
+            "carpooling": 0,
+            "active_transport": 0,
+            "electric_vehicles": 0
+        },
+        "energy": {
+            "efficient_appliances": 0,
+            "power_management": 0,
+            "energy_monitoring": 0,
+            "renewable_energy": 0,
+            "temperature_control": 0
+        },
+        "waste": {
+            "recycling_habits": 0,
+            "reusable_items": 0,
+            "plastic_reduction": 0,
+            "composting": 0,
+            "hazardous_waste": 0
+        },
+        "transportation": {
+            "public_transportation": 0,
+            "fuel_efficiency": 0,
+            "carpooling": 0,
+            "active_transport": 0,
+            "electric_vehicles": 0
+        },
+        "diet": {
+            "plant_based_diet": 0,
+            "local_food": 0,
+            "food_waste": 0,
+            "home_growing": 0,
+            "animal_products": 0
+        }
+    }'
 );
 
-INSERT INTO users (
-    last_name, first_name, lvl, points, badges, challenges_complete, good_categories, bad_categories
-) VALUES
-    ('Doe', 'John', 1, 0,
-        '["badge1", "badge2", "badge3"]',
-        '["challenge1", "challenge2"]',
-        '["recycling", "energy"]',
-        '["transport", "diet"]'
-    ),
-    ('Smith', 'Jane', 1, 0, 
-        '["badge1", "badge4"]', 
-        '["challenge1", "challenge3"]', 
-        '["energy", "transportation"]', 
-        '["water", "electricity"]'
-    );
+-- Example of inserting a default user, "John Doe"
+INSERT INTO users (email, username, password, lvl, points) 
+VALUES (
+    'johndoe@gmail.com',
+    'johndoe',
+    'johndoepassword',
+    1,
+    0
+);
