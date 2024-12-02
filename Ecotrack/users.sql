@@ -33,9 +33,6 @@ INSERT INTO users (
 
 
 /*
-
- PLANNING THE STYLE OF THE SQL FILE!
-
     ('johndoe@gmail.com','Doe','John', 'johndoepassword', 1, 0,
         '[]', BADGES
         '[]', CHALLENGES COMPLETE

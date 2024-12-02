@@ -7,8 +7,8 @@ h1 {
 }
 
 .welcome {
-    display: flex; /* Change to flex layout */
-    flex-direction: column; /* Stack the elements vertically */
+    display: flex;
+    flex-direction: column;
     width: 80%;
     max-width: 600px;
     margin: 0 auto;
@@ -16,22 +16,23 @@ h1 {
     background-color: #f9f9f9;
     border-radius: 8px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    align-items: center; /* Center child elements horizontally */
+    align-items: center;
 }
 
 .welcome h3 {
     font-size: 25px;
-    align-self: flex-start; /* Align to the left */
+    align-self: flex-start;
 }
 
 .welcome h4 {
     font-size: 22px;
-    align-self: flex-start; /* Align to the left */
+    align-self: flex-start;
 }
 
 .welcome li {
     font-size: 19px;
-    align-self: flex-start; /* Align to the left */
+    align-self: flex-start;
+    margin-bottom: 5px;
 }
 
 .welcome em {
@@ -46,7 +47,7 @@ h1 {
     cursor: pointer;
     border: none;
     border-radius: 5px;
-    align-self: center; /* Center the button horizontally */
+    align-self: center;
 }
 
 .goQuestions:hover {

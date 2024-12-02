@@ -160,7 +160,7 @@
           "choices": ["Never", "Sometimes", "Usually", "Always"],
           "tip": "Support companies and brands that prioritize sustainability in their production processes.",
           "question-weight": 3.0,
-          "links": "environmental_impact"
+          "links": "environmental-impact"
         },
         {
           "subject": "mindful_consumption",
