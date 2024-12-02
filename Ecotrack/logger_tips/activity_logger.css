@@ -1,5 +1,5 @@
 body {
-    background-color: #80AF81;
+    background-color: #e8f5e9;
 }
 
 h1 {
@@ -110,6 +110,7 @@ h1 {
 
 .active-question-container .option-circle:hover {
     background-color: #45a049;
+    padding: 12px 22px;
 }
   
 .disabled-question-container {
