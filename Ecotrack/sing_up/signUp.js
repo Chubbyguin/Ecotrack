@@ -27,8 +27,12 @@ $(document).ready(function() {
                 // Show success message
                 alert(response.message);
                 
-                // Redirect to login page
-                window.location.href = './login.html';
+                // Try these different paths
+                window.location.href = 'login.html';
+                // or
+                window.location.href = '/login.html';
+                // or
+                window.location.href = '../login.html';
             },
             error: function(xhr) {
                 // Handle errors
