@@ -5,7 +5,6 @@
 }
 body {
     font-family: "Bantayog";
-    font-variant: uppercase;
     color: #1A5319;
     margin: 0;  /* Already reset in headerstyles.css */
     padding: 0;
@@ -62,13 +61,14 @@ form {
 }
 
 form input {
-    font-variant: uppercase; /* Makes all text small caps */
-    font-family: 'Bantayog';
+    font-family: 'arial';
     margin: 10px 0;
     padding: 10px;
     font-size: 16px;
     border: 1px solid #ccc;
     border-radius: 4px;
+    font-variant: normal ; /* Override any global uppercase */
+    text-transform: none; /* Explicitly disable transformation */
     
 }
 

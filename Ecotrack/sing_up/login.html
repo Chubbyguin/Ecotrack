@@ -6,7 +6,6 @@
     <title>EcoTrack - Login</title>
     <link rel="stylesheet" href="../resources/signUp.css">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="login.js" defer></script>
 </head>
 <body>
     <div class="left">
@@ -18,13 +17,14 @@
     <div class="right">
         <div class="form-container">
             <h2>Log In</h2>
-            <form id="login-form">
-                <input type="email" id="email" placeholder="Email Address" required>
-                <input type="password" id="password" placeholder="Password" required>
+            <form id="login-form" action="login.php" method="POST">
+                <input type="email" name="email" id="email" placeholder="Email Address" required>
+                <input type="password" name="password" id="password" placeholder="Password" required>
                 <button type="submit">Log In</button>
             </form>
-            <p class="login-text">New to EcoTrack? <a href="./signUp.html">Sign Up</a></p> <!-- Added Login Text -->
+            <p class="login-text">New to EcoTrack? <a href="./signup.html">Sign Up</a></p>
         </div>
     </div>
+    <script src="login.js"></script>
 </body>
 </html>
