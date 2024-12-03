@@ -1,26 +1,49 @@
-$(document).ready(function () {
-    // When the login form is submitted
-    $("#login-form").submit(function (event) {
-        event.preventDefault();
-
-        // Collect user input (email and password)
-        const email = $("#email").val();
-        const password = $("#password").val();
-
-        // Send the data to the server using AJAX
+$(document).ready(function() {
+    $('#login-form').on('submit', function(e) {
+        e.preventDefault();
+        
+        // Collect form data
+        var email = $('#email').val();
+        var password = $('#password').val();
+        
+        // Basic client-side validation
+        if (!email || !password) {
+            alert('Please enter both email and password');
+            return;
+        }
+        
+        // AJAX call to login
         $.ajax({
-            type: "POST",
-            url: "process_login.php",
-            data: { email: email, password: password },
-            success: function(response) {
-                // Show a success message or handle the response
-                alert(response);
+            url: 'login.php',
+            method: 'POST',
+            data: {
+                email: email,
+                password: password
             },
-            error: function(xhr, status, error) {
-                // Handle any errors
-                console.error(error);
+            dataType: 'json',
+            success: function(response) {
+                // Show success message
+                alert(response.message);
+                
+                // Redirect to dashboard or main page
+                // You might want to customize this based on your app structure
+                window.location.href = "../Profile.html";
+            },
+            error: function(xhr) {
+                // Handle errors
+                var errorMessage = 'Login failed';
+                
+                // Try to parse error message from server
+                try {
+                    errorMessage = JSON.parse(xhr.responseText).error;
+                } catch(e) {
+                    // If parsing fails, use default message
+                    errorMessage = xhr.responseText || 'Login failed';
+                }
+                
+                // Show error to user
+                alert('Error: ' + errorMessage);
             }
         });
     });
 });
-
