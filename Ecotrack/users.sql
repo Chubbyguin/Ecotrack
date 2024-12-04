@@ -1,50 +1,7 @@
 CREATE TABLE users (
-   userid int(10) unsigned NOT NULL AUTO_INCREMENT,
-   email varchar(100) NOT NULL,
-   last_name varchar(100) NOT NULL,
-   first_name varchar(100) NOT NULL,
-   lvl int(10) unsigned NOT NULL,
-   points int(10) unsigned NOT NULL,
-   badges JSON DEFAULT NULL,
-   challenges_complete JSON DEFAULT NULL,
-   good_categories JSON DEFAULT NULL,
-   bad_categories JSON DEFAULT NULL,
-   bad_subjects JSON DEFAULT NULL,
-   PRIMARY KEY (userid)
-);
-
-INSERT INTO users (
-    email, last_name, first_name, lvl, points, badges, challenges_complete, good_categories, bad_categories, bad_subjects
-) VALUES
-    ('johndoe@gmail.com','Doe','John', 1, 0,
-        '[]',
-        '[]',
-        '["purchasing", "energy", "waste", "transportation", "diet"]',
-        '[]',
-        '[]'
-    ),
-    ('janesmith@gmail.com','Smith','Jane', 1, 0, 
-        '["badge1", "badge4"]', 
-        '["challenge1", "challenge3"]', 
-        '["energy", "transportation", "waste"]', 
-        '["purchasing", "diet"]',
-        '["minimal_packaging","local_food","home_growing"]'
-    );
-
-/* 
-ALGORITHM: A bad subject is defined as any subject < 0, a neutral subject is defined as any subject = 0, and a good subject is defined
-as any subject > 0. For the bad subjects, propagate at MOST four random tips and AT LEAST zero.
-
-NOTES: user_id, email, last_name, first_name, password are self-explanatory. lvl (level) MUST BE default set to 1 and 
-points MUST BE default set to 0 when a user signs up for an account, badges and completed_challenges MUST also be EMPTY.
-For category_scores, it lists the five total categories and all subjects in it. The subjects are the ones that hold tips, so
-they must hold the value, (all MUST BE default set to 0 when user signs up).
-
-CREATE TABLE users (
     user_id INT AUTO_INCREMENT PRIMARY KEY,
     email VARCHAR(255) UNIQUE NOT NULL,
-    last_name VARCHAR(100),
-    first_name VARCHAR(100),
+    username VARCHAR(100) UNIQUE NOT NULL,
     password VARCHAR(255) NOT NULL,
     lvl int(10) unsigned NOT NULL,
     points int(10) unsigned NOT NULL,
@@ -89,13 +46,12 @@ CREATE TABLE users (
     }'
 );
 
-INSERT INTO users (email, last_name, first_name, password, is_active, is_verified) 
+-- Inserting a default user, "John Doe"
+INSERT INTO users (email, username, password, lvl, points) 
 VALUES (
     'johndoe@gmail.com',
-    'Doe',
-    'John',
+    'johndoe',
     'johndoepassword',
     1,
     0
 );
-*/
