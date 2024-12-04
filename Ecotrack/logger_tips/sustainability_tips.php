@@ -2,10 +2,18 @@
     <title>Sustainability Tips</title>
     <link rel="stylesheet" href="sustainability_tips.css">
     <script type ="text/JavaScript" src="../resources/jquery-3.1.1.min.js"></script>
+    <script type="text/JavaScript" src="tips_controller.js"></script>
     <meta charset="UTF-8">
 </head>
 
 <h1>Your Sustainability Tips</h1>
+
+<div class = "total-tip-container">
+    <div class="tip-container-1"></div>
+    <div class="tip-container-2"></div>
+    <div class="tip-container-3"></div>
+    <div class="tip-container-4"></div>
+</div>
 
 <div class="tip-container">
     <h1>First Tip: Fuel Efficiency</h1>
@@ -15,10 +23,7 @@
     <div class="image">
         <img src="tips-images/fuelefficiency.jpg" width="400" height="300">
     </div>
-    <p id="more_info">Need more information? We've got you covered:</p>
-    <a href="https://climateactionaccelerator.org/solutions/maintain-and-keep-vehicles-longer/">Maintain and Keep Vehicles Longer: Climate Action Accelerator</a>
-    <br>
-    <a href="https://ieeexplore.ieee.org/abstract/document/6553994">CO2 emissions reduction from proper vehicle maintenance and management system: Institute of Electrical and Electronics Engineers</a>
+    <div class="more_information_container"></div>
 </div>
 
 <!-- "subject": "fuel_efficiency",
@@ -55,6 +60,6 @@ foreach ($categoryScores as $category => $subjects) {
     }
 }
 
-$firstElement = $badSubjects[0];
-echo $firstElement;
+// $firstElement = $badSubjects[0];
+// echo $firstElement;
 ?>
