@@ -2,7 +2,7 @@
 $dbOk = false;
 
 // Create connection 
-@$db = new mysqli('localhost', 'root', 'Alesio1016--', 'EcoTrack'); 
+@$db = new mysqli('localhost', 'root', '', 'ecotrack'); 
 
 if ($db->connect_error) {
     echo 'Could not connect to the database. Error: ' . $db->connect_errno;
