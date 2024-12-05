@@ -56,14 +56,18 @@ head{
 .menu li{
     list-style: none;
     padding-left: 10%;
+    font-family: "Bantayog";
 }
 .menutitle{
     padding-left: 5%;
     font-size: 15px;
     font-weight: bold;
+
 }
 .logOut{
     padding:10px;
     margin-bottom: 10px;
     text-align: center;
+    font-family: "Bantayog";
+
 }
