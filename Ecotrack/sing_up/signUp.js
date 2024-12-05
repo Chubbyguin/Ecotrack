@@ -28,7 +28,7 @@ $(document).ready(function() {
                 alert(response.message);
                 
                 // Redirect to login page
-                window.location.href = "./login.html";
+                window.location.href = "../login.html";
             },
             error: function(xhr) {
                 // Handle errors
