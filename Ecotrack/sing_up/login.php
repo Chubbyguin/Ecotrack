@@ -4,6 +4,9 @@ ini_set('display_errors', 1);
 
 require_once 'db_connect.php';
 
+// Start session at the beginning
+session_start();
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $dbOk) {
     // Get and clean the input data
     $email = htmlspecialchars(trim($_POST["email"]));
@@ -36,12 +39,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $dbOk) {
                 $user = $result->fetch_assoc();
                 
                 if (password_verify($password, $user['password'])) {
+                    // Store email in session
+                    $_SESSION['email'] = $email;
+                    
                     // Login successful
                     http_response_code(200);
                     echo json_encode([
                         'message' => 'Login successful',
-                        'user_id' => $user['user_id'],
-                        'username' => $user['username']
+                        'email' => $email
                     ]);
                 } else {
                     http_response_code(401);
