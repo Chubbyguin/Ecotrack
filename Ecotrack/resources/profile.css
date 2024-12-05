@@ -5,6 +5,10 @@ body{
     margin:0;
     background-color: #FAF7F0;
 }
+@font-face{
+    font-family: 'Bantayog';
+    src: url("bantayog/Bantayog-Semilight.otf");
+}
 .userInfo{
     margin-top: 25px;
     border-radius: 10px;
@@ -40,4 +44,14 @@ body{
 #displayBadges li{
     list-style: none;
     display: inline;
+}
+#redirectForm{
+    font-family: "Bantayog";
+    font-size: 30px;   
+    justify-self: center;
+    width: 20vw;
+    height: 10vh;
+    border:3px solid black;
+    border-radius: 8px;
+    margin-top: 20px;
 }
