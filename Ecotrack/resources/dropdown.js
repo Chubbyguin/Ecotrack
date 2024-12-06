@@ -1,6 +1,6 @@
 menuOut=false;
 
-$('.dropMenu').click(function(){
+$('.dropDownMenu').click(function(){
   if (menuOut){
   		//Menu is visible, so HIDE menu
       $('.menu').animate({
@@ -13,5 +13,17 @@ $('.dropMenu').click(function(){
         right: 0
       },800);
       menuOut = true;
+  }
+})
+
+$('.logOut').click(function(){
+  let confirmedLogOut = confirm('Are you sure you want to log out?');
+  if(confirmedLogOut){
+    //Will delete the users login information from the current session
+    window.location.href = './login.html';
+    console.log('logging out');
+  }
+  else{
+    console.log('Cancelled Log out');
   }
 })
