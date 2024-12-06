@@ -1,0 +1,5 @@
+QUIZ SYSTEM
+
+After a user reviews their answers and clicks "Yes, submit", for a RANDOM QUESTION WITH A RANDOM CHANCE, make it so that they have to answer 
+a 10-15 second quiz, if they don't answer in time or get it wrong, the pts awarded for that question should be 0. Of course, only do the
+quiz if they responded positively to it, like if they said "Always".

@@ -46,7 +46,7 @@ CREATE TABLE users (
     }'
 );
 
--- Example of inserting a default user, "John Doe"
+-- Inserting a default user, "John Doe"
 INSERT INTO users (email, username, password, lvl, points) 
 VALUES (
     'johndoe@gmail.com',
