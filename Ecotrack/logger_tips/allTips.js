@@ -88,67 +88,67 @@
       "subject": "hazardous_waste",
       "tip": "Dispose of hazardous materials, such as batteries and electronics, at designated recycling centers.",
       "description": "Improper disposal of hazardous waste can harm the environment and human health. Designated centers ensure that these materials are processed safely and responsibly.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://dtsc.ca.gov/household-hazardous-waste/", "https://allsource-environmental.com/how-does-waste-affect-the-environment/"]
     },
     {
       "subject": "minimal_packaging",
       "tip": "Opt for products with minimal or recyclable packaging to reduce waste.",
       "description": "Excess packaging often ends up as waste in landfills. Choosing products with minimal or recyclable packaging supports sustainable practices and decreases waste production.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://atlantic.ca/the-case-against-overpackaging-why-less-is-more/", "https://altrolabels.com/blog/best-practices-for-reducing-packaging-waste/"]
     },
     {
       "subject": "second_hand",
       "tip": "Buy second-hand or refurbished items to extend the lifecycle of products.",
       "description": "Purchasing second-hand items reduces the demand for new production, conserving resources and energy. It’s also a cost-effective way to acquire quality goods while helping the environment.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://blog.shopgoodwill.com/english/thrifting-and-sustainability", "https://resourcerecovery.org.au/why-does-buying-second-hand-matter-supporting-sustainability-and-our-community/"]
     },
     {
       "subject": "environmental_impact",
       "tip": "Support companies and brands that prioritize sustainability in their production processes.",
       "description": "Researching and supporting eco-conscious brands encourages businesses to adopt sustainable practices. Your purchasing decisions can drive positive change in industries.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://allantgroup.com/blog/articles/sustainable-marketing-building-brands-with-purpose-and-eco-conscious-values", "https://www.weforum.org/stories/2021/05/eco-wakening-consumers-driving-sustainability/"]
     },
     {
       "subject": "mindful_consumption",
       "tip": "Purchase durable goods that last longer instead of cheaper, disposable alternatives.",
       "description": "Durable goods reduce waste and save money in the long run. Investing in quality products ensures they don’t need frequent replacement, lowering your overall consumption.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.thegreenmuseblog.com/articles/mindful-consumption-the-psychology-behind-sustainable-choices", "https://www.wehatetowaste.com/tips/durable-not-disposable/"]
     },
     {
       "subject": "sustainable_brands",
       "tip": "Think twice before buying to avoid unnecessary consumption and waste.",
       "description": "Mindful shopping practices prevent impulse purchases and reduce clutter. By carefully considering your needs, you can make more sustainable and impactful choices.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://slickeco.com/the-impact-of-sustainable-shopping-on-the-environment/", "https://minimalismlifestyle.com/mindful-consumption/mindful-shopping-habits-breaking-the-impulse-buying-cycle/"]
     },
     {
       "subject": "efficient_appliances",
       "tip": "Switch to LED light bulbs, which are more energy-efficient and last longer.",
       "description": "LED bulbs use significantly less electricity compared to traditional incandescent bulbs. They last longer, reducing the frequency of replacements and saving money over time.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://senergyaustralia.com.au/2024/02/10/exploring-the-environmental-benefits/", "https://www.lightup.com/learn/the-environmental-impact-of-led-lighting-sustainable-solutions-for-businesses/"]
     },
     {
       "subject": "power_management",
       "tip": "Unplug devices when they are not in use to avoid phantom energy consumption.",
       "description": "Many electronics consume energy even when turned off. Unplugging devices or using power strips can eliminate this wasteful energy usage and lower your electricity bill.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://learn.gexaenergy.com/article/myth-or-fact-unplugging-devices-saves-energy", "https://justenergy.com/blog/energy-vampires-which-electronics-are-the-worst/"]
     },
     {
       "subject": "energy_monitoring",
       "tip": "Use a programmable thermostat to optimize heating and cooling energy usage.",
       "description": "Programmable thermostats allow you to set heating and cooling schedules, ensuring energy is not wasted when no one is home. This helps reduce costs and energy consumption.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.energy.gov/energysaver/programmable-thermostats", "https://electricalindustry.ca/latest-articles/5274-thermostats-the-key-to-energy-efficiency/#:~:text=Programmable%20electronic%20thermostats%20result%20in,automatically%20increase%20when%20they%20return."]
     },
     {
       "subject": "renewable_energy",
       "tip": "Consider installing solar panels or other renewable energy solutions for your home.",
       "description": "Renewable energy sources like solar panels generate clean electricity, reducing reliance on fossil fuels. While the initial investment may be high, they offer long-term savings and environmental benefits.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.ucsusa.org/resources/benefits-renewable-energy-use", "https://www.revisionenergy.com/solar-information/solar-resources/10-reasons-go-solar/reduce-fossil-fuels"]
     },
     {
       "subject": "temperature_control",
       "tip": "Wash clothes in cold water and air dry them to save energy.",
       "description": "Using cold water for laundry reduces the energy needed to heat the water, which can significantly lower your utility bills. Air drying clothes eliminates the need for an electric dryer, further conserving energy and extending the life of your clothing by avoiding high heat.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.perchenergy.com/blog/lifestyle/save-energy-laundry-when-to-wash-clothes-money", "https://www.bhg.com/homekeeping/laundry-linens/tips-checklists/cold-water-laundry/"]
     }
   ]
 }
