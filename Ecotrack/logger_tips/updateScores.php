@@ -79,4 +79,20 @@ $updateQuery = 'UPDATE users SET category_scores = ? WHERE username="johndoe"';
 $stmt = $db->prepare($updateQuery);
 $stmt->bind_param('s', $updatedScores);
 $stmt->execute();
+
+// Giving the user some points when they fill out the activity logger
+$pointsQuery = 'SELECT points FROM users WHERE username="johndoe"';
+$result = $db->query($pointsQuery);
+$points = $result->fetch_assoc();
+$points = intval($points['points']);
+
+// User gets AT LEAST 50 points when they complete the activity logger, more logic needed...
+$updatedPoints = $points + 50;
+
+$updatePointsQuery = 'UPDATE users SET points = ? WHERE username="johndoe"';
+$stmt = $db->prepare($updatePointsQuery);
+$stmt->bind_param('i', $updatedPoints);
+$stmt->execute();
+
+$db->close();
 ?>

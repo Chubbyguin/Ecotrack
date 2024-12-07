@@ -9,11 +9,11 @@ CREATE TABLE users (
     completed_challenges JSON DEFAULT '[]',
     category_scores JSON DEFAULT '{
         "purchasing": {
-            "public_transportation": 0,
-            "fuel_efficiency": 0,
-            "carpooling": 0,
-            "active_transport": 0,
-            "electric_vehicles": 0
+            "minimal_packaging": 0,
+            "second_hand": 0,
+            "environmental_impact": 0,
+            "mindful_consumption": 0,
+            "sustainable_brands": 0
         },
         "energy": {
             "efficient_appliances": 0,
