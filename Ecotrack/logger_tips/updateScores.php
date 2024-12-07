@@ -1,14 +1,14 @@
 <?php
-session_start();
+header('Content-Type: application/json');
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Ensure both 'subjects' and 'answers' are received
-    if (isset($_POST['subjects']) && isset($_POST['answers'])) {
+    if (isset($_POST['subjects']) && isset($_POST['answers']) && isset($_POST['answersValue'])) {
         // Decode the JSON strings back into PHP arrays
         $subjectsArray = json_decode($_POST['subjects'], true);
         $answerArray = json_decode($_POST['answers'], true);
         $answerValueArray = json_decode($_POST['answersValue'], true);
 
-        if ($subjectsArray !== null && $answerArray !== null) {
+        if ($subjectsArray !== null && $answerArray !== null && $answerValueArray !== null) {
             // Process the arrays
             echo json_encode([
                 'status' => 'success',
@@ -56,7 +56,7 @@ for($i=1; $i<$numRows; $i++){
     $final[$subjectsArray[$j]] = $scoretoUpdate;
 }
 
-@ $db = new mysqli('localhost', 'root', '', 'users');
+@ $db = new mysqli('localhost', 'root', 'Marvin0101@', 'ecotrack');
 $query = 'SELECT category_scores FROM users WHERE username="johndoe"';
 $result = $db->query($query);
 $categoryScoresArray = $result->fetch_assoc();
