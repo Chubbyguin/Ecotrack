@@ -4,10 +4,9 @@ $(document).ready(function () {
     console.log("Document ready");  // Check if code is running at all
 
     class Question {
-        constructor(q, choices, weight, links, subject){
+        constructor(q, choices, links, subject){
             this.q = q;
             this.choices = choices;
-            this.weight = weight;
             this.links = links;
             this.subject = subject;
         }
@@ -50,7 +49,6 @@ $(document).ready(function () {
                     const q100 = new Question(
                         selectedQuestion.question,
                         selectedQuestion.choices,
-                        selectedQuestion["question-weight"],
                         selectedQuestion.links,
                         selectedQuestion.subject
                     );
@@ -77,8 +75,9 @@ $(document).ready(function () {
             output += "<div class=\"options-container\">";
 
             for (var j = 0; j < questionsArr[i].choices.length; j++) {
-                output += "<button class=\"option-circle\" onclick=\"selectOption(this, " + i + ", responseMap)\">" 
-                               + questionsArr[i].choices[j] + "</button>";
+                output += "<button class=\"option-circle\" data-optiondata=\"" + j + 
+                          "\" onclick=\"selectOption(this, " + i + ", responseMap)\">" 
+                          + questionsArr[i].choices[j] + "</button>";
             }
         
             output += "</div>";

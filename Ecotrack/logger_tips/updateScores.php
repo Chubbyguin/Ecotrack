@@ -1,21 +1,82 @@
 <?php
 header('Content-Type: application/json');
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    // Ensure both 'subjects' and 'answers' are received
+    if (isset($_POST['subjects']) && isset($_POST['answers']) && isset($_POST['answersValue'])) {
+        // Decode the JSON strings back into PHP arrays
+        $subjectsArray = json_decode($_POST['subjects'], true);
+        $answerArray = json_decode($_POST['answers'], true);
+        $answerValueArray = json_decode($_POST['answersValue'], true);
 
-$questionsArr = $_POST['questionsArr']; 
-$responseMap = $_POST['responseMap'];
-
-if($questionsArr && $responseMap){
+        if ($subjectsArray !== null && $answerArray !== null && $answerValueArray !== null) {
+            // Process the arrays
+            echo json_encode([
+                'status' => 'success',
+                'subjects' => $subjectsArray,
+                'answers' => $answerArray,
+                'answersValue' => $answerValueArray
+            ]);
+        } else {
+            echo json_encode([
+                'status' => 'error',
+                'message' => 'Invalid JSON data'
+            ]);
+        }
+    } else {
+        echo json_encode([
+            'status' => 'error',
+            'message' => 'Missing data'
+        ]);
+    }
+} else {
     echo json_encode([
-        "status" => "success",
-        "message" => "Data received",
-        "questions" => $questionsArr,
-        "responses" => $responseMap
+        'status' => 'error',
+        'message' => 'Invalid request method'
     ]);
 }
-else {
-    echo json_encode([
-        "status" => "error",
-        "message" => "Missing data"
-    ]);
+// Make a map of subjects and the scores to be updated
+$final = array();
+$numRows = 6;
+for($i=1; $i<$numRows; $i++){
+    $scoretoUpdate = 0;
+    if($answerValueArray[$i] == 0){
+        $scoretoUpdate = -50;
+    }
+    else if($answerValueArray[$i] == 1){
+        $scoretoUpdate = -25;
+    }
+    else if($answerValueArray[$i] == 2){
+        $scoretoUpdate = 25;
+    }
+    else if($answerValueArray[$i] == 3){
+        $scoretoUpdate = 50;
+    }
+
+    $j = $i - 1;
+    $final[$subjectsArray[$j]] = $scoretoUpdate;
 }
+
+@ $db = new mysqli('localhost', 'root', 'Marvin0101@', 'ecotrack');
+$query = 'SELECT category_scores FROM users WHERE username="johndoe"';
+$result = $db->query($query);
+$categoryScoresArray = $result->fetch_assoc();
+$categoryScoresArray = json_decode($categoryScoresArray['category_scores'], true); 
+
+foreach ($final as $subject => $score) {
+    // Check if the subject exists in the category scores and update the corresponding nested value
+    foreach ($categoryScoresArray as $category => &$categoryData) {
+        if (isset($categoryData[$subject])) {
+            $categoryData[$subject] += $score;
+        }
+    }
+}
+
+// Re-encode the updated array into JSON
+$updatedScores = json_encode($categoryScoresArray);
+
+// Update the database with the new category scores
+$updateQuery = 'UPDATE users SET category_scores = ? WHERE username="johndoe"';
+$stmt = $db->prepare($updateQuery);
+$stmt->bind_param('s', $updatedScores);
+$stmt->execute();
 ?>

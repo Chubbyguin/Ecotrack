@@ -54,11 +54,15 @@ $categoryScores = json_decode($record['category_scores'], true);
 // Iterate through the categories and subjects
 foreach ($categoryScores as $category => $subjects) {
     foreach ($subjects as $subject => $score) {
-        if ($score == 0) {
+        if ($score < 0) {
             $badSubjects[] = $subject;
         }
     }
 }
+
+echo "<script>
+    const badSubjects = " . json_encode($badSubjects) . ";
+</script>";
 
 // $firstElement = $badSubjects[0];
 // echo $firstElement;
