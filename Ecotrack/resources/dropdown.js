@@ -20,7 +20,7 @@ $('.logOut').click(function(){
   let confirmedLogOut = confirm('Are you sure you want to log out?');
   if(confirmedLogOut){
     //Will delete the users login information from the current session
-    window.location.href = './login.html';
+    window.location.href = '../sign_up/logout.php'; 
     console.log('logging out');
   }
   else{
