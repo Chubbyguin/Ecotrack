@@ -84,22 +84,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     $('.submit-button').click(function(){ 
-        // $.ajax({
-        //     type: "post",
-        //     url: "updateScores.php",
-        //     dataType: "json",
-        //     data: {
-        //         questionsArr: questionsArr,
-        //         responseMap: responseMap
-        //     },
-        //     success: function(responseData, status) {
-        //         console.log("Response from server:", responseData);
-        //     },
-        //     error: function(msg) {
-        //         console.log(msg.status + " " + msg.statusText);
-        //     }
-        // });
-
         console.log("Sending data:", {
             responseMap: responseMap,
             questionsArr: questionsArr,
@@ -130,10 +114,10 @@ document.addEventListener('DOMContentLoaded', function () {
         };
         
         $.ajax({
-            type: "POST",  // Use POST method
-            url: "updateScores.php",  // Correct PHP file
-            dataType: "json",  // Expecting JSON response
-            data: postData,  // Send serialized data
+            type: "POST",
+            url: "updateScores.php",
+            dataType: "json",
+            data: postData,
             success: function(responseData, status) {
                 console.log("Response from server:", responseData);
             },
@@ -178,7 +162,7 @@ document.addEventListener('DOMContentLoaded', function () {
         selectOption = function(button, questionIndex, responseMap) {
             var buttonValue = button.textContent;
             var optionData = button.dataset.optiondata;
-            
+
             questionIndex++;
             var mapKey = questionIndex.toString();
 
