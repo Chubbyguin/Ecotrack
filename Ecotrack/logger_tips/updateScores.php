@@ -36,8 +36,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 // Make a map of subjects and the scores to be updated
 $final = array();
-$numRows = 6;
-for($i=1; $i<$numRows; $i++){
+$numRows = 5;
+for($i=0; $i<$numRows; $i++){
     $scoretoUpdate = 0;
     if($answerValueArray[$i] == 0){
         $scoretoUpdate = -50;
