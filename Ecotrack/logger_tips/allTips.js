@@ -4,85 +4,85 @@
       "subject": "public_transportation",
       "tip": "Consider using public transportation whenever possible to reduce your carbon footprint.",
       "description": "Public transportation systems like buses, subways, and trains are more energy-efficient than personal vehicles, as they reduce the number of individual cars on the road. By using public transit, you can significantly lower greenhouse gas emissions while also saving on fuel costs.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.epa.gov/transportation-air-pollution-and-climate-change/carbon-pollution-transportation", "https://www.transit.dot.gov/sites/fta.dot.gov/files/docs/PublicTransportationsRoleInRespondingToClimateChange2010.pdf"]
     },
     {
       "subject": "fuel_efficiency",
       "tip": "Maintain your vehicle regularly to ensure it runs efficiently and emits less pollution.",
       "description": "Regular maintenance, such as changing oil, replacing air filters, and checking tire pressure, helps your car operate at its best. An efficiently running vehicle burns less fuel, which reduces harmful emissions and saves money on gas.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://matteroftrust.org/environmental-benefits-of-fuel-efficient-cars-that-all-should-know/#:~:text=The%20lesser%20the%20fuel%20consumption,the%20atmosphere%20is%20considerably%20less.", "https://www.epa.gov/transportation-air-pollution-and-climate-change/what-you-can-do-reduce-pollution-vehicles-and#:~:text=Fueleconomy.gov-,Don't%20Idle,Clean%20school%20bus:%20Idle%20reduction"]
     },
     {
       "subject": "carpooling",
       "tip": "Carpool or share rides with colleagues and friends to save fuel and reduce emissions.",
       "description": "Sharing rides reduces the number of vehicles on the road, which decreases traffic congestion and emissions. It’s also a cost-effective way to split travel expenses and build stronger connections with your carpool group.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.bnl.gov/rideshare/benefits.php", "https://www.nps.gov/pore/learn/nature/climatechange_action_transportation.htm"]
     },
     {
       "subject": "active_transport",
       "tip": "Switch to walking or biking for short trips instead of using a car.",
       "description": "Walking or biking not only reduces your carbon footprint but also promotes physical health and saves money on fuel. It’s an excellent way to integrate exercise into your daily routine while minimizing environmental impact.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://afdc.energy.gov/conserve/active-transportation", "https://coolcalifornia.arb.ca.gov/sustainable_transportation"]
     },
     {
       "subject": "electric_vehicles",
       "tip": "Consider transitioning to an electric or hybrid vehicle if feasible.",
       "description": "Electric and hybrid vehicles produce fewer emissions compared to traditional gasoline cars. They are becoming more affordable and accessible, and many governments offer incentives for making the switch, contributing to a cleaner environment.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.factcheck.org/2024/02/electric-vehicles-contribute-fewer-emissions-than-gasoline-powered-cars-over-their-lifetimes/", "https://steerev.com/electric-vehicles-evs/environmental-benefits-of-electric-vehicles/"]
     },
     {
       "subject": "plant_based_diet",
       "tip": "Incorporate more plant-based meals into your diet to reduce environmental impact.",
       "description": "Plant-based foods require less land, water, and energy to produce compared to animal products. By eating more vegetables, fruits, grains, and legumes, you can lower your ecological footprint and enjoy a healthier diet.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.hsph.harvard.edu/news/hsph-in-the-news/vegan-diet-health-environment/", "https://sustainability.stanford.edu/news/could-going-vegan-help-reduce-greenhouse-gas-emissions"]
     },
     {
       "subject": "local_food",
       "tip": "Buy locally sourced food to support local farmers and reduce food transportation emissions.",
       "description": "Local food travels shorter distances to reach your plate, resulting in fewer transportation-related emissions. Additionally, buying locally supports your community’s economy and often provides fresher produce.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://livinggreen.ifas.ufl.edu/topics/food/locally-grown/", "https://www.canr.msu.edu/news/7_benefits_of_eating_local_foods"]
     },
     {
       "subject": "food_waste",
       "tip": "Avoid food waste by planning meals and using leftovers creatively.",
       "description": "Wasting food contributes to unnecessary greenhouse gas emissions from production, transportation, and disposal. Meal planning ensures you buy only what you need, while leftovers can be transformed into new dishes, reducing waste.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://unu.edu/ehs/series/5-reasons-reduce-food-waste-and-promote-sustainable-consumption-patterns", "https://umaine.edu/sustainability/2021/04/25/food-waste/"]
     },
     {
       "subject": "home_growing",
       "tip": "Choose seasonal produce to reduce the need for energy-intensive storage and transportation.",
       "description": "Seasonal foods are often more flavorful and less expensive, as they don’t require long-distance shipping or cold storage. Eating seasonally supports sustainable agricultural practices and reduces your carbon footprint.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.glasgowsciencecentre.org/our-blog/can-eating-seasonal-food-improve-health-and-reduce-greenhouse-gas-emissions", "https://ourworldindata.org/food-choice-vs-eating-local"]
     },
     {
       "subject": "animal_products",
       "tip": "Reduce consumption of meat and dairy products, which have a higher carbon footprint.",
       "description": "Animal agriculture is a significant source of greenhouse gas emissions. By reducing meat and dairy in your diet, you can contribute to lower emissions, conserve resources, and explore new, nutritious plant-based options.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://sentientmedia.org/meat-and-dairy-emissions-deadline/", "https://www.unep.org/news-and-stories/press-release/novel-meat-and-dairy-alternatives-could-help-curb-climate-harming"]
     },
     {
       "subject": "recycling_habits",
       "tip": "Separate recyclable materials from general waste to minimize landfill use.",
       "description": "Recycling helps convert waste into reusable materials, reducing the need for raw resources and energy. Proper sorting ensures recyclable items don’t end up in landfills, which contributes to environmental pollution.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://moveforhunger.org/blog/complete-guide-recycling", "https://www.americangeosciences.org/critical-issues/faq/how-does-recycling-save-energy"]
     },
     {
       "subject": "reusable_items",
       "tip": "Use reusable bags, containers, and bottles to cut down on single-use plastics.",
       "description": "Single-use plastics often end up in landfills or oceans, where they take hundreds of years to decompose. Reusable items are durable, cost-effective, and reduce waste significantly over time.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.vanellagroupmn.com/the-environmental-and-health-impacts-of-single-use-plastics-and-what-we-can-do-to-reduce-their-use", "https://ecolivinghive.com/reducing-plastic-waste-20-sustainable-alternatives-to-single-use-plastics/"]
     },
     {
       "subject": "plastic_reduction",
       "tip": "Donate or repurpose items instead of throwing them away.",
       "description": "Finding new uses for items or donating them extends their lifecycle and keeps them out of landfills. This reduces waste and helps others who can benefit from items you no longer need.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://19january2021snapshot.epa.gov/recycle/reducing-and-reusing-basics_.html", "https://thereusepeople.org/why-reuse-is-important/"]
     },
     {
       "subject": "composting",
       "tip": "Compost organic waste to reduce the amount of trash you send to landfills.",
       "description": "Composting transforms food scraps and yard waste into nutrient-rich soil. It’s an effective way to reduce methane emissions from landfills while enriching your garden or plants.",
-      "links": ["Link1", "Link2"]
+      "links": ["https://www.epa.gov/recycle/composting-home", "https://www.letsgocompost.org/post/environmental-impacts-composting-and-the-reduction-of-greenhouse-gas-emissions"]
     },
     {
       "subject": "hazardous_waste",

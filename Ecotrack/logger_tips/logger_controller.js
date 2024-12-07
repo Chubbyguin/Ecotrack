@@ -4,12 +4,10 @@ $(document).ready(function () {
     console.log("Document ready");  // Check if code is running at all
 
     class Question {
-        constructor(q, choices, weight, links, subject){
+        constructor(q, choices, links){
             this.q = q;
             this.choices = choices;
-            this.weight = weight;
             this.links = links;
-            this.subject = subject;
         }
     }
 
@@ -50,9 +48,7 @@ $(document).ready(function () {
                     const q100 = new Question(
                         selectedQuestion.question,
                         selectedQuestion.choices,
-                        selectedQuestion["question-weight"],
                         selectedQuestion.links,
-                        selectedQuestion.subject
                     );
                     console.log(JSON.stringify(selectedQuestion, null, 2));                         
                     questionsArr.push(q100);

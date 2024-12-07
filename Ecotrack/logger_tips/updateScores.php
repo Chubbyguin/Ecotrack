@@ -1,6 +1,9 @@
 <?php
 header('Content-Type: application/json');
 
+@$db = new mysqli('localhost', 'root', '', 'boom');
+// WE CANT CONNECT TO THIS IN WEB SERVER BECAUSE OF THIS ^^^^^^ DB!!!
+
 $questionsArr = $_POST['questionsArr']; 
 $responseMap = $_POST['responseMap'];
 
