@@ -73,8 +73,9 @@ $(document).ready(function () {
             output += "<div class=\"options-container\">";
 
             for (var j = 0; j < questionsArr[i].choices.length; j++) {
-                output += "<button class=\"option-circle\" onclick=\"selectOption(this, " + i + ", responseMap)\">" 
-                               + questionsArr[i].choices[j] + "</button>";
+                output += "<button class=\"option-circle\" data-optiondata=\"" + j + 
+                          "\" onclick=\"selectOption(this, " + i + ", responseMap)\">" 
+                          + questionsArr[i].choices[j] + "</button>";
             }
         
             output += "</div>";

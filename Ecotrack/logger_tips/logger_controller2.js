@@ -84,21 +84,63 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     $('.submit-button').click(function(){ 
+        // $.ajax({
+        //     type: "post",
+        //     url: "updateScores.php",
+        //     dataType: "json",
+        //     data: {
+        //         questionsArr: questionsArr,
+        //         responseMap: responseMap
+        //     },
+        //     success: function(responseData, status) {
+        //         console.log("Response from server:", responseData);
+        //     },
+        //     error: function(msg) {
+        //         console.log(msg.status + " " + msg.statusText);
+        //     }
+        // });
+
+        console.log("Sending data:", {
+            responseMap: responseMap,
+            questionsArr: questionsArr,
+            changeValues: changeValues
+        });
+
+        // Initializing all answers and all subjects
+        var answerArray = [];
+        for(let [key,value] of responseMap){
+            answerArray.push(value);
+        }
+
+        var answerValueArray = []
+        for(let [key,value] of changeValues){
+            answerValueArray.push(value);
+        }
+
+        var subjectsArray = [];
+        for (var i = 0; i < questionsArr.length; i++) {
+            subjectsArray.push(questionsArr[i].subject);
+        }
+                
+        // Serialize the array into a JSON string
+        var postData = {
+            subjects: JSON.stringify(subjectsArray),
+            answers: JSON.stringify(answerArray),
+            answersValue: JSON.stringify(answerValueArray)
+        };
+        
         $.ajax({
-            type: "post",
-            url: "updateScores.php",
-            dataType: "json",
-            data: {
-                questionsArr: questionsArr,
-                responseMap: responseMap
-            },
+            type: "POST",  // Use POST method
+            url: "updateScores.php",  // Correct PHP file
+            dataType: "json",  // Expecting JSON response
+            data: postData,  // Send serialized data
             success: function(responseData, status) {
                 console.log("Response from server:", responseData);
             },
             error: function(msg) {
-                console.log(msg.status + " " + msg.statusText);
+                console.log("Error:", msg.status + " " + msg.statusText);
             }
-        });
+        });    
 
         // Make everything dissapear except for the results text
         const getBackSubmit = document.querySelector('.back-submit');
@@ -135,12 +177,15 @@ document.addEventListener('DOMContentLoaded', function () {
         // Only redefine if the inline definition exists
         selectOption = function(button, questionIndex, responseMap) {
             var buttonValue = button.textContent;
+            var optionData = button.dataset.optiondata;
+            
             questionIndex++;
             var mapKey = questionIndex.toString();
 
             responseMap.set(mapKey, buttonValue);
+            changeValues.set(mapKey, optionData);
+            console.log(changeValues);
 
-            // Testing...
             console.log(responseMap);
 
             if(questionIndex < 5){
