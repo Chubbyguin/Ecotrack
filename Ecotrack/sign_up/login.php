@@ -3,10 +3,15 @@
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
+session_start();
+if(isset($_SESSION['username'])) {
+    $username = $_SESSION['username'];
+    // Use $email in your queries/logic
+
+}
+
 require_once 'db_connect.php';
 
-// Start session at the beginning
-session_start();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $dbOk) {
     // Get and clean the input data
@@ -42,7 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $dbOk) {
                 if (password_verify($password, $user['password'])) {
                     // Store email in session
                     $_SESSION['email'] = $email;
-                    
+
                     // Login successful
                     http_response_code(200);
                     echo json_encode([

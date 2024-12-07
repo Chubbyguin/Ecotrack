@@ -27,7 +27,7 @@ $(document).ready(function() {
                 
                 // Redirect to dashboard or main page
                 // You might want to customize this based on your app structure
-                window.location.href = "../Profile.html";
+                window.location.href = "../profile/profile.php";
             },
             error: function(xhr) {
                 // Handle errors

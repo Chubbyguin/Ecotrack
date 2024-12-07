@@ -30,7 +30,6 @@ body{
     
 }
 #levelBar{
-    width: 25%;
     background-color: #C2FFC7;
 }
 #levelAmount{
@@ -49,9 +48,18 @@ body{
     font-family: "Bantayog";
     font-size: 30px;   
     justify-self: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 20vw;
     height: 10vh;
+    background-color: #C2FFC7;
     border:3px solid black;
     border-radius: 8px;
     margin-top: 20px;
+}
+
+#redirectForm:hover {
+    background-color: #A8E6AF;
 }
