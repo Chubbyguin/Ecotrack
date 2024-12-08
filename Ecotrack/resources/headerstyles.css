@@ -64,10 +64,23 @@ head{
     font-weight: bold;
 
 }
+.menuButton{
+    border:3px solid #1A5319;
+}
+.menuButton :hover{
+    background-color: #D4D9C4;
+}
 .logOut{
     padding:10px;
     margin-bottom: 10px;
     text-align: center;
     font-family: "Bantayog";
+}
+a {
+    text-decoration: none; /* Removes the underline */
+    color: inherit; /* Ensures the link inherits the color of its parent */
+}
 
+a:visited {
+    color: inherit; /* Keeps the same color for visited links */
 }
