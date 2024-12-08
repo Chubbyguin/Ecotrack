@@ -210,6 +210,7 @@ function clickFinish(){
     // Build the review answers
     var output = '<div class="review-answers">';
     output += "<h4>Please review your answers before you submit.</h4>";
+    output += '<div class="down-arrow">↓</div>';
     let arrIndex = 0;
 
     for(let [key,value] of responseMap){
