@@ -73,7 +73,8 @@ if ($dbOk) {
         <li><a href="../profile/profile.php">Profile</a></li>
         <li><a href="./badges.php">Badges</a></li>
         <li><a href="./leaderboard.php">Leaderboard</a></li>
-        <li><a href="../logger_tips/activity_logger.html">activity_logger</a></li>
+        <li><a href="../logger_tips/activity_logger.html">Activity Logger</a></li>
+        <li><a href="../logger_tips/sustainability_tips.php">Sustainability Tips</a></li>
         <p class="logOut">Log out</p>
     </div>
 </head>
