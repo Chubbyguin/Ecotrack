@@ -76,13 +76,13 @@ foreach ($final as $subject => $score) {
 $updatedScores = json_encode($categoryScoresArray);
 
 // Update the database with the new category scores
-$updateQuery = 'UPDATE users SET category_scores = ? WHERE username="johndoe"';
+$updateQuery = 'UPDATE users SET category_scores = ? WHERE email="' . $emailSel . '"';
 $stmt = $db->prepare($updateQuery);
 $stmt->bind_param('s', $updatedScores);
 $stmt->execute();
 
 // Giving the user some points when they fill out the activity logger
-$pointsQuery = 'SELECT points FROM users WHERE username="johndoe"';
+$pointsQuery = 'SELECT points FROM users WHERE email="' . $emailSel . '"';
 $result = $db->query($pointsQuery);
 $points = $result->fetch_assoc();
 $points = intval($points['points']);
@@ -90,7 +90,7 @@ $points = intval($points['points']);
 // User gets AT LEAST 50 points when they complete the activity logger, more logic needed...
 $updatedPoints = $points + 50;
 
-$updatePointsQuery = 'UPDATE users SET points = ? WHERE username="johndoe"';
+$updatePointsQuery = 'UPDATE users SET points = ? WHERE email="' . $emailSel . '"';
 $stmt = $db->prepare($updatePointsQuery);
 $stmt->bind_param('i', $updatedPoints);
 $stmt->execute();
