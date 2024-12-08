@@ -93,14 +93,18 @@ h1 {
     margin-bottom: 8px;
 }
 
-/* .tip-container img {
+.tip-container-1 img,
+.tip-container-2 img,
+.tip-container-3 img {
     border-radius: 10px;
     text-align: center;
     box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-.image {
+.image-1,
+.image-2,
+.image-3 {
     display: flex;
     justify-content: center;
     justify-items: center;
-} */
+}
