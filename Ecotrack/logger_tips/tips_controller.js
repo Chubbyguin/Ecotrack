@@ -93,14 +93,14 @@ $(document).ready(function () {
             var output = '';
             var link100 = tipsToUpload[0].link1;
             var link200 = tipsToUpload[0].link2;
-            output += '<p id="more_info">Need more information? We\'ve got you covered:</p>';
+            output += '<p id="more_info_1">Need more information? We\'ve got you covered:</p>';
             output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
             output += '<br>';
             output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
-            $(".more_information_container").html(output); // Add the content
+            $(".more_information_container_1").html(output); // Add the content
         },
         function () {
-            $(".more_information_container").html(''); // Clear the content
+            $(".more_information_container_1").html(''); // Clear the content
         }
     );
 
@@ -111,14 +111,14 @@ $(document).ready(function () {
             var output = '';
             var link100 = tipsToUpload[1].link1;
             var link200 = tipsToUpload[1].link2;
-            output += '<p id="more_info">Need more information? We\'ve got you covered:</p>';
+            output += '<p id="more_info_2">Need more information? We\'ve got you covered:</p>';
             output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
             output += '<br>';
             output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
-            $(".more_information_container").html(output); // Add the content
+            $(".more_information_container_2").html(output); // Add the content
         },
         function () {
-            $(".more_information_container").html(''); // Clear the content
+            $(".more_information_container_2").html(''); // Clear the content
         }
     );
 
@@ -129,14 +129,14 @@ $(document).ready(function () {
             var output = '';
             var link100 = tipsToUpload[2].link1;
             var link200 = tipsToUpload[2].link2;
-            output += '<p id="more_info">Need more information? We\'ve got you covered:</p>';
+            output += '<p id="more_info_3">Need more information? We\'ve got you covered:</p>';
             output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
             output += '<br>';
             output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
-            $(".more_information_container").html(output); // Add the content
+            $(".more_information_container_3").html(output); // Add the content
         },
         function () {
-            $(".more_information_container").html(''); // Clear the content
+            $(".more_information_container_3").html(''); // Clear the content
         }
     );
 
