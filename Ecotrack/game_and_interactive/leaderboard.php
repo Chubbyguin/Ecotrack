@@ -70,11 +70,11 @@ if ($dbOk) {
     </section>
     <div class="menu">
         <p class="menutitle"></p>
-        <li><a href="../profile/profile.php">Profile</a></li>
-        <li><a href="./badges.php">Badges</a></li>
-        <li><a href="./leaderboard.php">Leaderboard</a></li>
-        <li><a href="../logger_tips/activity_logger.html">Activity Logger</a></li>
-        <li><a href="../logger_tips/sustainability_tips.php">Sustainability Tips</a></li>
+        <li class="menuButton"><a href="../profile/profile.php">Profile</a></li>
+        <li class="menuButton"><a href="./badges.php">Badges</a></li>
+        <li class="menuButton"><a href="./leaderboard.php">Leaderboard</a></li>
+        <li class="menuButton"><a href="../logger_tips/activity_logger.html">Activity Logger</a></li>
+        <li class="menuButton"><a href="../logger_tips/sustainability_tips.php">Sustainability Tips</a></li>
         <p class="logOut">Log out</p>
     </div>
 </head>

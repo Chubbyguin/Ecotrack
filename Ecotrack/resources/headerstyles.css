@@ -39,6 +39,7 @@ head{
     padding:0px;
     align-items: center;
     background-color: transparent;
+    cursor: pointer;
 }
 .menu{
     position:fixed;
@@ -54,9 +55,10 @@ head{
 
 }
 .menu li{
+    font-size: 20px;
     list-style: none;
-    padding-left: 10%;
     font-family: "Bantayog";
+    text-align: center;
 }
 .menutitle{
     padding-left: 5%;
@@ -65,16 +67,23 @@ head{
 
 }
 .menuButton{
+    padding: 10px;
     border:3px solid #1A5319;
+    cursor: pointer;
 }
-.menuButton :hover{
+.menuButton:hover{
     background-color: #D4D9C4;
 }
 .logOut{
-    padding:10px;
-    margin-bottom: 10px;
+    padding: 10px;
     text-align: center;
     font-family: "Bantayog";
+    border: 3px solid #1A5319; /* Optional: Adds a border for consistency */
+    margin-top: 50vh;
+}
+.logOut:hover{
+    background-color: #D4D9C4;
+    cursor: pointer;
 }
 a {
     text-decoration: none; /* Removes the underline */
