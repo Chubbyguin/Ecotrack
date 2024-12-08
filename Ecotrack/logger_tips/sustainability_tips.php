@@ -9,9 +9,9 @@
 <h1>Your Sustainability Tips</h1>
 
 <div class = "total-tip-container">
-    <div class="tip-container-1">
-    <div class="tip-container-2">
-    <div class="tip-container-3">
+    <div class="tip-container-1"></div>
+    <div class="tip-container-2"></div>
+    <div class="tip-container-3"></div>
 </div>
 
 <?php
