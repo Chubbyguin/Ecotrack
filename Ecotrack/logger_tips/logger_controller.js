@@ -71,7 +71,7 @@ $(document).ready(function () {
                 var output = "<div class=\"disabled-question-container\" data-question=\"" + i + "\">"; 
             }
             output += "<div class=\"question\">" + questionsArr[i].q + "</div>";
-            output += "<div class=\"img\">" + "<img src=\"images/" + questionsArr[i].links + ".png\" width=\"475\" height=\"400\">" + "</div>";
+            output += "<div class=\"img\">" + "<img src=\"images/" + questionsArr[i].links + ".png\" width=\"375\" height=\"300\">" + "</div>";
             output += "<div class=\"options-container\">";
 
             for (var j = 0; j < questionsArr[i].choices.length; j++) {
