@@ -1,9 +1,32 @@
 <head>
     <title>Sustainability Tips</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../resources/headerstyles.css">
+    <script src="../resources/dropdown.js" defer></script>
     <link rel="stylesheet" href="sustainability_tips.css">
     <script type ="text/JavaScript" src="../resources/jquery-3.1.1.min.js"></script>
     <script type="text/JavaScript" src="tips_controller.js"></script>
-    <meta charset="UTF-8">
+
+    <section class="header">
+        <h2><a href="../profile/profile.php">
+            <img src="../resources/EcotrackLogo.png" width="70px" height="70px">
+        </a></h2>
+        <h1>
+            Ecotrack
+        </h1>
+        <h3>
+            <img src="../resources/Dropdown.png" class="dropDownMenu" width="60px" height="60px">
+        </h3>
+    </section>
+    <div class="menu">
+        <p class="menutitle"></p>
+        <li><a href="../profile/profile.php">Profile</a></li>
+        <li><a href="../game_and_interactive/badges.php">Badges</a></li>
+        <li><a href="../game_and_interactive/leaderboard.php">Leaderboard</a></li>
+        <li><a href="./activity_logger.html">Activity Logger</a></li>
+        <li><a href="./sustainability_tips.php">Sustainability Tips</a></li>
+        <p class="logOut">Log Out</p>
+    </div>
 </head>
 
 <h1>Your Sustainability Tips</h1>
