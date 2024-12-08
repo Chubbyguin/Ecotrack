@@ -5,7 +5,7 @@ CREATE TABLE users (
     email VARCHAR(255) UNIQUE NOT NULL,
     username VARCHAR(100) UNIQUE NOT NULL,
     password VARCHAR(255) NOT NULL,
-    lvl int(10) unsigned NOT NULL DEFAULT 0,
+    lvl int(10) unsigned NOT NULL,
     points int(10) unsigned NOT NULL,
     badges JSON DEFAULT '[]',
     completed_challenges JSON DEFAULT '[]',
@@ -49,16 +49,16 @@ CREATE TABLE users (
 );
 
 -- Example of inserting a default user, "John Doe"
-INSERT INTO users (email, username, password, points)
+INSERT INTO users (email, username, password, lvl, points)
 VALUES 
-    ('test1@gmail.com', 'first', '1234', 210),
-    ('test9@gmail.com', 'ninth', '1234', 130),
-    ('test2@gmail.com', 'second', '1234', 200),
-    ('test3@gmail.com', 'third', '1234', 190),
-    ('test5@gmail.com', 'fifth', '1234', 170),
-    ('test4@gmail.com', 'fourth', '1234', 180),
-    ('test7@gmail.com', 'seventh', '1234', 150),
-    ('test8@gmail.com', 'eighth', '1234', 140),
-    ('test6@gmail.com', 'sixth', '1234', 160),
-    ('test10@gmail.com', 'tenth', '1234', 120);
+    ('test1@gmail.com', 'first', '1234', 2, 210),
+    ('test9@gmail.com', 'ninth', '1234', 1, 130),
+    ('test2@gmail.com', 'second', '1234', 2, 200),
+    ('test3@gmail.com', 'third', '1234', 1, 190),
+    ('test5@gmail.com', 'fifth', '1234', 1, 170),
+    ('test4@gmail.com', 'fourth', '1234', 1, 180),
+    ('test7@gmail.com', 'seventh', '1234', 1, 150),
+    ('test8@gmail.com', 'eighth', '1234', 1, 140),
+    ('test6@gmail.com', 'sixth', '1234', 1, 160),
+    ('test10@gmail.com', 'tenth', '1234', 1, 120);
 

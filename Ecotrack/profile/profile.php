@@ -28,9 +28,18 @@
                 // Fetch the user data
                 $user = $result->fetch_assoc();
                 $username = $user['username'];
-                $level = $user['lvl'];
                 $points = $user['points'];
+                $level = floor($points / 100);
                 $xpPercentage = ($points % 100);
+
+                $updateQuery = "UPDATE users SET lvl = ? WHERE email = ?";
+                $updateStatement = $db->prepare($updateQuery);
+                if ($updateStatement) {
+                    $updateStatement->bind_param("is", $level, $email);
+                    $updateStatement->execute();
+                    $updateStatement->close();
+                }
+
                 $earnedBadges = json_decode($user['badges'], true) ?? [];
 
             }
@@ -101,7 +110,7 @@
                     Level: <?php echo htmlspecialchars($level); ?>
                 </div>
                 <div id="xpAmount">
-                    <?php echo htmlspecialchars($points); ?>/100
+                    <?php echo htmlspecialchars($xpPercentage); ?>/100
                 </div>
             </li>
             <div id="levelContainer">
