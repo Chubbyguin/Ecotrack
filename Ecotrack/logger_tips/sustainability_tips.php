@@ -8,23 +8,11 @@
 
 <h1>Your Sustainability Tips</h1>
 
-<div class = "total-tip-container"></div>
-
-<!-- <div class="tip-container">
-    <h1>First Tip: Fuel Efficiency</h1>
-    <h2>Maintain your vehicle regularly to ensure it runs efficiently and emits less pollution.</h2>
-    <p>Regular maintenance, such as changing oil, replacing air filters, and checking tire pressure, helps your car operate at its best. An efficiently running vehicle burns less fuel, which reduces harmful emissions and saves money on gas.</p>
-    <br>
-    <div class="image">
-        <img src="tips-images/fuelefficiency.jpg" width="400" height="300">
-    </div>
-    <div class="more_information_container"></div>
-</div> -->
-
-<!-- "subject": "fuel_efficiency",
-"tip": "Maintain your vehicle regularly to ensure it runs efficiently and emits less pollution.",
-"description": "Regular maintenance, such as changing oil, replacing air filters, and checking tire pressure, helps your car operate at its best. An efficiently running vehicle burns less fuel, which reduces harmful emissions and saves money on gas.",
-"links": ["Link1", "Link2"] -->
+<div class = "total-tip-container">
+    <div class="tip-container-1">
+    <div class="tip-container-2">
+    <div class="tip-container-3">
+</div>
 
 <?php
 @ $db = new mysqli('localhost', 'root', 'Marvin0101@', 'ecotrack');
