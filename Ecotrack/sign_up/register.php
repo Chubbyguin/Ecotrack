@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $dbOk) {
         $hashedPassword = password_hash($password, PASSWORD_BCRYPT);
 
         // Prepare the insert statement
-        $insQuery = "INSERT INTO users (username, email, password, lvl, points) VALUES (?, ?, ?, 1, 0)";
+        $insQuery = "INSERT INTO users (username, email, password, lvl, points) VALUES (?, ?, ?, 0, 0)";
         $statement = $db->prepare($insQuery);
         
         if ($statement) {
