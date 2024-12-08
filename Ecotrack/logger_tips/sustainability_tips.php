@@ -8,6 +8,8 @@
 
 <h1>Your Sustainability Tips</h1>
 
+<div class= "no-tip-container"></div>
+
 <div class = "total-tip-container">
     <div class="tip-container-1"></div>
     <div class="tip-container-2"></div>
@@ -15,8 +17,10 @@
 </div>
 
 <?php
-@ $db = new mysqli('localhost', 'root', 'Marvin0101@', 'ecotrack');
-$query = "SELECT category_scores FROM users WHERE username = 'johndoe'";
+session_start();
+@$db = new mysqli('varugrrpi.eastus.cloudapp.azure.com', 'root', 'Marvin0101@', 'ecotrack');
+$emailSel = $_SESSION['email'];
+$query = 'SELECT category_scores FROM users WHERE email="' . $emailSel . '"';
 $result = $db->query($query);
 
 if ($result === false) {

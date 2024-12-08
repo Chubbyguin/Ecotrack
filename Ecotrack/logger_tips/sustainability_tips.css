@@ -6,6 +6,16 @@ h1 {
     text-align: center;
 }
 
+.no-tip-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#no_tips {
+    font-size: 30px;
+}
+
 .total-tip-container { 
     display: flex;
     justify-content: center;
