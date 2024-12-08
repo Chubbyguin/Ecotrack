@@ -18,7 +18,7 @@
 
 <?php
 session_start();
-@$db = new mysqli('varugrrpi.eastus.cloudapp.azure.com', 'root', 'Marvin0101@', 'ecotrack');
+@$db = new mysqli('localhost', 'root', 'Marvin0101@', 'ecotrack');
 $emailSel = $_SESSION['email'];
 $query = 'SELECT category_scores FROM users WHERE email="' . $emailSel . '"';
 $result = $db->query($query);
