@@ -94,9 +94,9 @@ $(document).ready(function () {
             var link100 = tipsToUpload[0].link1;
             var link200 = tipsToUpload[0].link2;
             output += '<p id="more_info_1">Need more information? We\'ve got you covered:</p>';
-            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
+            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first source.</a>';
             output += '<br>';
-            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
+            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second source!</a>';
             $(".more_information_container_1").html(output); // Add the content
         },
         function () {
@@ -112,9 +112,9 @@ $(document).ready(function () {
             var link100 = tipsToUpload[1].link1;
             var link200 = tipsToUpload[1].link2;
             output += '<p id="more_info_2">Need more information? We\'ve got you covered:</p>';
-            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
+            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first source.</a>';
             output += '<br>';
-            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
+            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second source!</a>';
             $(".more_information_container_2").html(output); // Add the content
         },
         function () {
@@ -130,9 +130,9 @@ $(document).ready(function () {
             var link100 = tipsToUpload[2].link1;
             var link200 = tipsToUpload[2].link2;
             output += '<p id="more_info_3">Need more information? We\'ve got you covered:</p>';
-            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
+            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first source.</a>';
             output += '<br>';
-            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
+            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second source!</a>';
             $(".more_information_container_3").html(output); // Add the content
         },
         function () {
