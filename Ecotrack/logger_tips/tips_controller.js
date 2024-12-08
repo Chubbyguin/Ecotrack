@@ -71,7 +71,7 @@ $(document).ready(function () {
                 tipOutput += "<p>" + tipsToUpload[i].desc + "</p>";
                 tipOutput += "<br>";
                 tipOutput += '<div class=\"image-' + (i+1) + '\">';
-                tipOutput += "<img src = \"" + tipsToUpload[i].img + "\" width=\"400\" height=\"300\">";
+                tipOutput += "<img src = \"tips-images/" + tipsToUpload[i].img + "\" width=\"400\" height=\"300\">";
                 tipOutput += "</div>";
                 tipOutput += '<div class=\"more_information_container_' + (i+1) +'\"></div>';
                 // tipOutput += "</div>";
@@ -94,9 +94,9 @@ $(document).ready(function () {
             var link100 = tipsToUpload[0].link1;
             var link200 = tipsToUpload[0].link2;
             output += '<p id="more_info">Need more information? We\'ve got you covered:</p>';
-            output += '<a href="' + link100 + '">Discover more details in this first link!</a>';
+            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
             output += '<br>';
-            output += '<a href="' + link200 + '">Still curious? Find out more in this second link!</a>';
+            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
             $(".more_information_container").html(output); // Add the content
         },
         function () {
@@ -112,9 +112,9 @@ $(document).ready(function () {
             var link100 = tipsToUpload[1].link1;
             var link200 = tipsToUpload[1].link2;
             output += '<p id="more_info">Need more information? We\'ve got you covered:</p>';
-            output += '<a href="' + link100 + '">Discover more details in this first link!</a>';
+            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
             output += '<br>';
-            output += '<a href="' + link200 + '">Still curious? Find out more in this second link!</a>';
+            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
             $(".more_information_container").html(output); // Add the content
         },
         function () {
@@ -130,9 +130,9 @@ $(document).ready(function () {
             var link100 = tipsToUpload[2].link1;
             var link200 = tipsToUpload[2].link2;
             output += '<p id="more_info">Need more information? We\'ve got you covered:</p>';
-            output += '<a href="' + link100 + '">Discover more details in this first link!</a>';
+            output += '<a href="' + link100 + '" target="_blank">Discover more details in this first link!</a>';
             output += '<br>';
-            output += '<a href="' + link200 + '">Still curious? Find out more in this second link!</a>';
+            output += '<a href="' + link200 + '" target="_blank">Still curious? Find out more in this second link!</a>';
             $(".more_information_container").html(output); // Add the content
         },
         function () {
