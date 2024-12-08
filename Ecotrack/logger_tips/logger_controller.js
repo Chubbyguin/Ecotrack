@@ -21,7 +21,7 @@ $(document).ready(function () {
         console.log("First AJAX response:", responseData);  // Check first AJAX response
         const firstName = responseData.first_name;
         const getWelcomeMsg = document.querySelector('.WelcomeMsg');
-        getWelcomeMsg.append(firstName + "'s Activity Logger");
+        getWelcomeMsg.append(firstName + " Activity Logger");
 
         return $.ajax({
             url: "questionBank.js",
