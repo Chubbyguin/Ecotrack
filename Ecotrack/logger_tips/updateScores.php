@@ -52,8 +52,7 @@ for($i=0; $i<$numRows; $i++){
         $scoretoUpdate = 50;
     }
 
-    $j = $i - 1;
-    $final[$subjectsArray[$j]] = $scoretoUpdate;
+    $final[$subjectsArray[$i]] = $scoretoUpdate;
 }
 
 @ $db = new mysqli('localhost', 'root', 'Marvin0101@', 'ecotrack');
