@@ -92,7 +92,6 @@
         </h3>
     </section>
     <div class="menu">
-        <p class="menutitle"></p>
         <li class="menuButton"><a href="./profile.php">Profile</a></li>
         <li class="menuButton"><a href="../game_and_interactive/badges.php">Badges</a></li>
         <li class="menuButton"><a href="../game_and_interactive/leaderboard.php">Leaderboard</a></li>
