@@ -131,6 +131,6 @@
         </ul>
     </section>
     <section id="redirectForm" >
-        Fill out the form here
+        Fill Our Your Activity Logger
     </section>
 </body>
