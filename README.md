@@ -8,16 +8,16 @@ EcoTrack is a web-based application designed to promote sustainable living by he
 ---
 
 ## **Features**
-- **Personalized Dashboard**: Track your daily, weekly, and monthly ecological footprint.
-- **Goal Setting**: Set and monitor sustainability goals, such as reducing plastic usage or carbon emissions.
-- **Educational Resources**: Access tips and articles to learn more about sustainable living.
-- **Community Engagement**: Participate in challenges, and and earn rewards.
+- **Profile**: View your points, level, and badges.
+- **Activity Logger**: Answer 5 questions with over 3000 possible arrangements.
+- **Educational Resources**: Access sustainability tips and articles to learn more about sustainable living.
 - **Data Insights**: Visualize your impact through a level and point system.
+- **Community Engagement**: Aim to be the best through a leaderboard system that holds the top 10 users with the most points.
 
 ---
 
 ## **Technology Stack**
-- **Frontend**: HTML5, CSS3, JavaScript
+- **Frontend**: HTML, CSS, JavaScript
 - **Backend**: MySQL, PHP
 - **Database**: MariaDB
 - **Version Control**: Git/GitHub
