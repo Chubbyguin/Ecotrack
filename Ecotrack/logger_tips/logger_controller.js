@@ -1,7 +1,6 @@
 var questionsArr = [];
 
 $(document).ready(function () {
-    console.log("Document ready");  // Check if code is running at all
 
     class Question {
         constructor(q, choices, links, subject){
@@ -18,7 +17,6 @@ $(document).ready(function () {
         dataType: "json",
     })
     .then(function(responseData){
-        console.log("First AJAX response:", responseData);  // Check first AJAX response
         const firstName = responseData.first_name;
         const getWelcomeMsg = document.querySelector('.WelcomeMsg');
         getWelcomeMsg.append(firstName + " Activity Logger");
@@ -30,7 +28,6 @@ $(document).ready(function () {
         });
     })
     .then(function(questionData){
-        console.log("Second AJAX response:", questionData);  // Check second AJAX response
         const totalCategories = ["transportation", "energy", "waste", "purchasing", "diet"];
         const questionBank = questionData.questionBank;
         // Selects five completely random questions from logger_questions.js
@@ -45,20 +42,18 @@ $(document).ready(function () {
                     var randomIndex2 = Math.floor(Math.random() * questionsList.length);
                     var selectedQuestion = questionsList[randomIndex2];
                     // Constructs a new Question instance based on selected random question
-                    // console.log(selectedQuestion.image);
                     const q100 = new Question(
                         selectedQuestion.question,
                         selectedQuestion.choices,
                         selectedQuestion.links,
                         selectedQuestion.subject
-                    );
-                    console.log(JSON.stringify(selectedQuestion, null, 2));                         
+                    );                     
                     questionsArr.push(q100);
                     break;
                 }
             }
         }
-        console.log("Questions array built:", questionsArr);  // Check array before returning
+
         return questionsArr;
     })
     .then(function(questionsArr) {

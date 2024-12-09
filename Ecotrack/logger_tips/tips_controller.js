@@ -19,7 +19,6 @@ $(document).ready(function () {
             dataType: "json",
         })
         .then(function(responseData) {
-            console.log("First AJAX response:", responseData);
         
             var allTipsData = responseData.allTips;
             for (var i = 0; i < badSubjects.length; i++) {
@@ -35,10 +34,6 @@ $(document).ready(function () {
                     var link2 = badSubjectObj['links'][1];
                     var subject = badSubjectObj['subject'];
                     var image = badSubjectObj['image'];
-        
-                    console.log("Tip:", tip);
-                    console.log("Description:", desc);
-                    console.log("Links:", link1, link2);
 
                     const t100 = new Tip(tip, desc, link1, link2, subject, image);
                     tipsToUpload.push(t100);
@@ -51,7 +46,6 @@ $(document).ready(function () {
             if(tipsToUpload.length > 0){
                 for(var i = 0; i < tipsToUpload.length; i++){
                     var tipOutput = '';
-                    // tipOutput += "<div class=\"tip-container-" + (i+1) + "\">";
                     var h1Output = '';
                     let originalString = tipsToUpload[i].subject;
                     let titleizedString = originalString
@@ -74,9 +68,7 @@ $(document).ready(function () {
                     tipOutput += "<img src = \"tips-images/" + tipsToUpload[i].image + "\" width=\"400\" height=\"300\">";
                     tipOutput += "</div>";
                     tipOutput += '<div class=\"more_information_container_' + (i+1) +'\"></div>';
-                    // tipOutput += "</div>";
                     $(".tip-container-" + (i+1)).append(tipOutput);
-                    // $(".total-tip-container").append(tipOutput);
                 }
             }
 
