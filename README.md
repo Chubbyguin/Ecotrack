@@ -1,4 +1,4 @@
-# **EcoTrack - A Smart Way to Sustainable Living**
+# **EcoTrack - A Smart Way to Sustainable Living 🌱**
 
 <img src="https://github.com/user-attachments/assets/f5c715f7-9b8d-433d-a96e-7ff8f0583782" width="300">
 
