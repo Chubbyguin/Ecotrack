@@ -2,7 +2,7 @@
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
-require_once 'db_connect.php';
+require_once './sign_up/db_connect.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $dbOk) {
     // Get and clean the input data
