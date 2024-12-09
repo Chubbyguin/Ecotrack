@@ -69,7 +69,6 @@ if ($dbOk) {
         </h3>
     </section>
     <div class="menu">
-        <p class="menutitle"></p>
         <li class="menuButton"><a href="../profile/profile.php">Profile</a></li>
         <li class="menuButton"><a href="./badges.php">Badges</a></li>
         <li class="menuButton"><a href="./leaderboard.php">Leaderboard</a></li>
