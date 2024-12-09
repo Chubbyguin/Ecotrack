@@ -1,5 +1,9 @@
 body {
+    margin:0px;
     background-color: #e8f5e9;
+}
+head{
+    margin:0px;
 }
 
 h1 {
