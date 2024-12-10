@@ -65,7 +65,7 @@ $(document).ready(function () {
                     tipOutput += "<p>" + tipsToUpload[i].desc + "</p>";
                     tipOutput += "<br>";
                     tipOutput += '<div class=\"image-' + (i+1) + '\">';
-                    tipOutput += "<img src = \"tips-images/" + tipsToUpload[i].image + "\" width=\"400\" height=\"300\">";
+                    tipOutput += "<img src=\"tips-images/" + tipsToUpload[i].image + "\" width=\"400\" height=\"300\" alt=\"Image relating to a sustainability tip\">";
                     tipOutput += "</div>";
                     tipOutput += '<div class=\"more_information_container_' + (i+1) +'\"></div>';
                     $(".tip-container-" + (i+1)).append(tipOutput);

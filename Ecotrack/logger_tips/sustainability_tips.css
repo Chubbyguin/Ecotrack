@@ -107,6 +107,8 @@ h1 {
     font-size: 20px;
     display: block;
     margin-bottom: 8px;
+    color: blue;
+    text-decoration: underline;
 }
 
 .tip-container-1 img,
