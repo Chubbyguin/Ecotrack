@@ -14,7 +14,7 @@ questionBank.js, and updateScores.php. It also uses the images directory.
 a welcome message that breaks down some ground rules (the main one being honesty!). Then, it calls upon JavaScript to get 1 random question from 1 random category for
 a total of 5 questions. Note that there HAS TO be one question from every category. Users can go back to or to any question using the navigation arrows. After they
 submit, they are thanked as their responses get sent to updateScores.php. In this php file, each answer is worth a specific number of points ranging from -50 to 50.
-In every question, the format for choices goes like this: the leftmost (or worst) choice is worth -50, then -25, then 25, then the rightmost (or best) choice is worth 50.
+In every question, the format for choices goes like this: the leftmost (or worst) choice is worth -50 points, then -25, then 25, then the rightmost (or best) choice is worth 50 points.
 
 ---
 
