@@ -20,7 +20,7 @@ In every question, the format for choices goes like this: the leftmost (or worst
 
 ## **In Detail: Sustainability Tips**
 - **Files/Folders**: The files involved in sustainability tips are: sustainability_tips.css, sustainability_tips.php, tips_controller.js, allTips.js. It also uses
-- the tips-images directory.
+the tips-images directory.
 
 - **Explanation**: Sustainability tips first use the common header and interactable menu applied on every page in EcoTrack. Then, right upon entry, it displays
 three tips. The main idea is that it's grabbing the 3 LOWEST scores BELOW 0 from the SQL database. Of course, there could be a case where there are only 2, 1, or 0
