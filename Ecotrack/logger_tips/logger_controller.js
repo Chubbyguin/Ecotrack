@@ -30,7 +30,7 @@ $(document).ready(function () {
     .then(function(questionData){
         const totalCategories = ["transportation", "energy", "waste", "purchasing", "diet"];
         const questionBank = questionData.questionBank;
-        // Selects five completely random questions from logger_questions.js
+        // Selects five completely random questions from questionBank.js
         while(totalCategories.length > 0){
             const randomIndex = Math.floor(Math.random() * totalCategories.length);
             var categoryName = totalCategories[randomIndex];
@@ -66,7 +66,7 @@ $(document).ready(function () {
                 var output = "<div class=\"disabled-question-container\" data-question=\"" + i + "\">"; 
             }
             output += "<div class=\"question\">" + questionsArr[i].q + "</div>";
-            output += "<div class=\"img\">" + "<img src=\"images/" + questionsArr[i].links + ".png\" width=\"375\" height=\"300\">" + "</div>";
+            output += "<div class=\"img\">" + "<img src=\"images/" + questionsArr[i].links + ".png\" width=\"375\" height=\"300\" alt=\"Image relating to a question\">" + "</div>";
             output += "<div class=\"options-container\">";
 
             for (var j = 0; j < questionsArr[i].choices.length; j++) {

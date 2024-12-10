@@ -38,6 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 // Make a map of subjects and the scores to be updated
 $final = array();
 $numRows = 5;
+$addedPoints = 0;
 for($i=0; $i<$numRows; $i++){
     $scoretoUpdate = 0;
     if($answerValueArray[$i] == 0){
@@ -48,9 +49,11 @@ for($i=0; $i<$numRows; $i++){
     }
     else if($answerValueArray[$i] == 2){
         $scoretoUpdate = 25;
+        $addedPoints += 25;
     }
     else if($answerValueArray[$i] == 3){
         $scoretoUpdate = 50;
+        $addedPoints += 50;
     }
 
     $final[$subjectsArray[$i]] = $scoretoUpdate;
@@ -87,8 +90,8 @@ $result = $db->query($pointsQuery);
 $points = $result->fetch_assoc();
 $points = intval($points['points']);
 
-// User gets AT LEAST 50 points when they complete the activity logger, more logic needed...
-$updatedPoints = $points + 50;
+// User gets AT LEAST 50 points when they complete the activity logger, and ADDITIONAL POINTS based on answers.
+$updatedPoints = $points + 50 + $addedPoints;
 
 $updatePointsQuery = 'UPDATE users SET points = ? WHERE email="' . $emailSel . '"';
 $stmt = $db->prepare($updatePointsQuery);
